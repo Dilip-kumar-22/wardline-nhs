@@ -1,0 +1,42 @@
+/*
+  Windows high-contrast ("forced colours") repaints backgrounds and text in the user's palette. Two things were lost:
+  marks drawn with CSS backgrounds (legend keys, the holdout bars of the model comparison) and selection shown by fill
+  alone (current page, chosen measure, chosen theme).
+*/
+@media (forced-colors: active) {
+  /* A chart panel keeps the application's own colours, like a picture. The browser does not repaint the SVG marks inside
+     it, so a repainted panel would leave dark marks on a dark ground and legends without their keys. Every colour pair
+     used here is the one the contrast test already checks. */
+  .wl-chart {
+    forced-color-adjust: none;
+    background: var(--c-bg);
+    color: var(--c-ink);
+    padding: var(--space-2);
+  }
+
+  /* small diagrams that are not inside a chart card */
+  .wl-split,
+  .wl-mini,
+  .wl-timeline,
+  .wl-timeline__key {
+    forced-color-adjust: none;
+    background: var(--surface);
+    color: var(--ink);
+    padding: var(--space-2);
+  }
+
+  /* selection: the system highlight pair, which the user chose to be visible */
+  .wl-nav__link[aria-current='page'],
+  .wl-theme input:checked + .wl-theme__chip,
+  .wl-seg__opt input:checked + span,
+  .wl-pres__btn[aria-pressed='true'],
+  .wl-pres__btn[aria-checked='true'] {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+  }
+
+  .wl-nav__link[aria-current='page'] .wl-nav__idx {
+    color: HighlightText;
+  }
+}

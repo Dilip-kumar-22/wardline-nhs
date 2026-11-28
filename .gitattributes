@@ -1,0 +1,13 @@
+# Repository line-ending policy.
+# This machine's system gitconfig sets core.autocrlf=true; the repository must not depend on that.
+* text=auto eol=lf
+
+# Hash-pinned evidence must stay byte-identical on every checkout, on every OS.
+reference/wardline-prototype.html -text
+
+# Binary evidence and assets.
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.pdf binary
+*.woff2 binary

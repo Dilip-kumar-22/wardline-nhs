@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "Wardline: hospital admission activity and seasonal demand in England"
+type: software
+authors:
+  - name: "Wardline project authors"
+version: "0.1.0"
+license: MIT
+url: "https://dilip-kumar-22.github.io/wardline-nhs/"
+repository-code: "https://github.com/Dilip-kumar-22/wardline-nhs"

@@ -1,0 +1,466 @@
+/*
+  Presentation mode: a full-screen stage on the dark panel colours of whichever theme is active. Large type, one idea per
+  slide, controlled transitions (opacity and a short rise) that the Animation button or prefers-reduced-motion turns off.
+*/
+.wl-pres {
+  --c-ink: var(--panel-ink);
+  --c-muted: var(--panel-muted);
+  --c-grid: var(--panel-grid);
+  --c-bar: var(--panel-bar);
+  --c-bar2: var(--panel-muted);
+  --c-hi: var(--hi-dark);
+  --c-bg: var(--panel);
+  --c-focus: var(--nav-focus);
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  background: var(--panel);
+  color: var(--panel-ink);
+  font-family: var(--font-ui);
+  overflow: hidden;
+}
+
+.wl-pres :focus-visible {
+  outline: 3px solid var(--nav-focus);
+  outline-offset: 2px;
+}
+
+.wl-pres__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-6);
+}
+
+.wl-pres__brand {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.wl-pres__brand span {
+  margin-left: var(--space-2);
+  font-family: var(--font-ui);
+  font-size: var(--fs-label);
+  letter-spacing: 0.14em;
+  color: var(--panel-muted);
+}
+
+.wl-pres__routes {
+  display: inline-flex;
+  gap: var(--space-2);
+}
+
+.wl-pres__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target-min);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--panel-muted);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--panel-ink);
+  font: inherit;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.wl-pres__btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--panel-ink) 12%, transparent);
+}
+
+.wl-pres__btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.wl-pres__btn[aria-pressed='true'],
+.wl-pres__btn[aria-checked='true'] {
+  border-color: var(--hi-dark);
+  box-shadow: inset 0 -3px 0 var(--hi-dark);
+}
+
+.wl-pres__btn--primary {
+  border-color: var(--hi-dark);
+  background: var(--hi-dark);
+  color: var(--panel);
+}
+
+.wl-pres__btn--primary:hover:not(:disabled) {
+  background: var(--hi-dark);
+  filter: brightness(1.08);
+}
+
+.wl-pres__progress {
+  display: flex;
+  gap: 4px;
+  padding: 0 var(--space-6);
+}
+
+.wl-pres__seg {
+  flex: 1;
+  height: 6px;
+  background: var(--panel-grid);
+}
+
+.wl-pres__seg[data-state='done'] {
+  background: var(--panel-bar);
+}
+
+.wl-pres__seg[data-state='now'] {
+  background: var(--hi-dark);
+}
+
+.wl-pres__main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-height: 0;
+  padding: var(--space-4) var(--space-6);
+}
+
+.wl-pres__chapter {
+  margin: 0;
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--panel-muted);
+}
+
+.wl-pres__h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, min(5.5vw, 9vh), 5rem); /* also bounded by height so a short screen keeps room for the chart */
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.wl-pres__slide {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  font-size: clamp(1rem, min(2vw, 2.7vh), 1.75rem); /* by height as well: a laptop or projector screen is short */
+  line-height: 1.45;
+  animation: wl-pres-in var(--dur-slow) var(--ease-out) both;
+}
+
+@keyframes wl-pres-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+.wl-pres[data-motion='off'] *,
+.wl-pres[data-motion='off'] *::before,
+.wl-pres[data-motion='off'] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+.wl-pres__center {
+  display: grid;
+  align-content: center;
+  gap: var(--space-4);
+  min-height: 100%;
+}
+
+.wl-pres__kicker {
+  margin: 0 0 var(--space-2);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--hi-dark);
+}
+
+.wl-pres__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, min(14vw, 22vh), 11rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.wl-pres__lede,
+.wl-pres__statement,
+.wl-pres__body {
+  max-width: 34ch;
+  margin: 0 0 var(--space-4);
+}
+
+.wl-pres__lede {
+  max-width: 28ch;
+  font-size: clamp(1.25rem, min(3vw, 4.2vh), 2.5rem);
+}
+
+.wl-pres__statement {
+  max-width: 32ch;
+  font-size: clamp(1.25rem, min(3vw, 4vh), 2.5rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.wl-pres__body {
+  max-width: 40ch;
+  color: var(--panel-muted);
+}
+
+.wl-pres__meta {
+  margin: 0;
+  color: var(--panel-muted);
+  font-size: var(--fs-body);
+}
+
+.wl-pres__cols {
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+
+.wl-pres__stack {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.wl-pres__list {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding-left: 1.25em;
+  list-style: disc;
+}
+
+.wl-pres__list--small {
+  font-size: 0.8em;
+  color: var(--panel-muted);
+}
+
+.wl-pres__big {
+  display: grid;
+  margin: 0 0 var(--space-4);
+}
+
+.wl-pres__bignum {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, min(9vw, 12vh), 7rem);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+
+.wl-pres__biglab {
+  font-size: 0.8em;
+  color: var(--panel-muted);
+}
+
+.wl-pres__chart {
+  min-width: 0;
+}
+
+.wl-pres__chartnote {
+  margin: var(--space-3) 0 0;
+  max-width: 60ch;
+  font-size: 0.75em;
+  color: var(--panel-muted);
+}
+
+.wl-pres__facts,
+.wl-pres__defs {
+  display: grid;
+  gap: var(--space-4) var(--space-8);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  margin: 0;
+}
+
+.wl-pres__facts dt,
+.wl-pres__defs dt {
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--hi-dark);
+}
+
+.wl-pres__facts dd,
+.wl-pres__defs dd {
+  margin: var(--space-1) 0 0;
+  overflow-wrap: anywhere;
+}
+
+.wl-pres__mono {
+  font-family: var(--font-mono);
+}
+
+.wl-pres__findings {
+  list-style: decimal;
+  display: grid;
+  gap: var(--space-6);
+  max-width: 52ch;
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.wl-pres__src {
+  display: block;
+  margin-top: var(--space-1);
+  font-size: 0.6em;
+  color: var(--panel-muted);
+}
+
+.wl-pres .wl-seg__legend {
+  color: var(--panel-muted);
+}
+
+.wl-pres .wl-timeline__cell {
+  border-color: var(--panel-muted);
+}
+
+.wl-pres .wl-timeline__cell[data-have='true'] {
+  border-color: var(--panel-bar);
+  background: var(--panel-bar);
+}
+
+.wl-pres .wl-timeline__cell[data-phase='tune']:not([data-have='true']),
+.wl-pres .wl-timeline__cell[data-phase='test']:not([data-have='true']) {
+  border-color: var(--hi-dark);
+}
+
+/* the forecast split sits on the dark presentation panel: the page version's light cells made its text unreadable */
+.wl-pres .wl-split li {
+  border-top-color: var(--panel-muted);
+  background: color-mix(in srgb, var(--panel-ink) 8%, transparent);
+}
+
+.wl-pres .wl-split li[data-part='development'] {
+  border-top-color: var(--panel-bar);
+}
+
+.wl-pres .wl-split li[data-part='holdout'],
+.wl-pres .wl-split li[data-part='forward'] {
+  border-top-color: var(--hi-dark);
+}
+
+.wl-pres__notes {
+  flex: none; /* in the flow, under the slide: the slide area shrinks instead of being covered */
+  max-height: 34vh;
+  overflow: auto;
+  padding: var(--space-4) var(--space-6);
+  border: 2px solid var(--hi-dark);
+  background: var(--panel); /* the accent heading is 4.95:1 on the panel itself; a tinted background would drop it below 4.5 */
+  font-size: var(--fs-body);
+}
+
+.wl-pres__notes h2 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--fs-small);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--hi-dark);
+}
+
+.wl-pres__notes ul {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.wl-pres__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  padding: var(--space-3) var(--space-6) var(--space-4);
+  border-top: 1px solid var(--panel-grid);
+}
+
+.wl-pres__count {
+  margin: 0 var(--space-2);
+  font-size: var(--fs-small);
+  font-variant-numeric: tabular-nums;
+  color: var(--panel-muted);
+}
+
+.wl-pres__keys {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: var(--fs-label);
+  color: var(--panel-muted);
+}
+
+.wl-pres__timer {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: var(--p);
+  height: 4px;
+  background: var(--hi-dark);
+}
+
+@media (min-width: 900px) {
+  .wl-pres__cols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-12);
+  }
+
+  .wl-pres__main {
+    padding: var(--space-6) var(--space-12);
+  }
+}
+
+/* Short screens (a laptop at 125 per cent, a 1280 x 800 or 1366 x 768 projector): less chrome and tighter spacing, and a
+   chart no wider than its height can afford. Anything that still does not fit scrolls inside the slide. */
+@media (max-height: 900px) {
+  .wl-pres__top {
+    padding-block: var(--space-2);
+  }
+
+  .wl-pres__main {
+    gap: var(--space-2);
+    padding-block: var(--space-3);
+  }
+
+  .wl-pres__h1 {
+    font-size: clamp(1.75rem, min(4.5vw, 7vh), 3.5rem);
+  }
+
+  .wl-pres__stack,
+  .wl-pres__list,
+  .wl-pres__facts,
+  .wl-pres__defs,
+  .wl-pres__findings {
+    gap: var(--space-2) var(--space-6);
+  }
+
+  .wl-pres__lede,
+  .wl-pres__statement,
+  .wl-pres__body,
+  .wl-pres__big {
+    margin-bottom: var(--space-2);
+  }
+
+  .wl-pres__chart {
+    max-width: max(32rem, 135vh);
+  }
+
+  .wl-pres__bar {
+    padding-block: var(--space-2);
+  }
+
+  .wl-pres__keys {
+    display: none; /* the same keys are listed in the notes and the user guide */
+  }
+}

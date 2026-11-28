@@ -1,0 +1,389 @@
+/* Shell and page layout. Rhythm: 4/8/12/16/24/32/48/64. Breakpoints: nav collapses at 1024; two-column content at 880. */
+
+.wl-skip {
+  position: absolute;
+  left: var(--space-4);
+  top: -5rem;
+  z-index: 100;
+  padding: var(--space-3) var(--space-4);
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.wl-skip:focus {
+  top: var(--space-4);
+}
+
+.wl-shell {
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  min-height: 100dvh;
+}
+
+/* ---- rail (desktop sidebar) ------------------------------------------------ */
+/* The rail is a full-height grid column (its colour never stops mid-page); only its content is sticky. */
+.wl-rail {
+  background: var(--nav);
+  color: var(--nav-ink);
+  transition:
+    background-color var(--dur-base) ease,
+    color var(--dur-base) ease;
+}
+
+.wl-rail__inner {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  height: 100dvh;
+  padding: var(--space-8) var(--space-4) var(--space-6);
+  overflow-y: auto;
+}
+
+.wl-rail :focus-visible {
+  outline-color: var(--nav-focus);
+}
+
+.wl-rail__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.wl-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: inherit;
+  text-decoration: none;
+}
+
+.wl-brand__text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.wl-wordmark {
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.wl-wordmark__dot {
+  color: var(--nav-accent);
+}
+
+.wl-brand__tag {
+  font-size: var(--fs-label);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: var(--nav-accent);
+  line-height: 1.2;
+}
+
+.wl-menu-btn {
+  display: none;
+}
+
+.wl-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.wl-nav__label {
+  margin: 0 0 var(--space-2);
+  padding: 0 var(--space-3);
+  font-family: var(--font-ui);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--nav-ink-muted);
+}
+
+.wl-nav__link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--target-min);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  color: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color var(--dur-fast) ease;
+}
+
+.wl-nav__link:hover {
+  background: color-mix(in srgb, var(--nav-ink) 9%, transparent);
+}
+
+.wl-nav__link[aria-current='page'] {
+  background: color-mix(in srgb, var(--nav-ink) 14%, transparent);
+  box-shadow: inset 3px 0 0 var(--nav-accent);
+  font-weight: 600;
+}
+
+.wl-nav__idx {
+  min-width: 1.5rem;
+  font-size: var(--fs-small);
+  color: var(--nav-ink-muted);
+}
+
+.wl-rail__foot {
+  margin: auto 0 0;
+  padding: var(--space-4) var(--space-3) 0;
+  border-top: 1px solid color-mix(in srgb, var(--nav-ink) 20%, transparent);
+  font-size: var(--fs-label);
+  line-height: 1.7;
+  color: var(--nav-ink-muted);
+}
+
+/* ---- main column --------------------------------------------------------------- */
+.wl-main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 100dvh;
+  max-width: var(--page-max);
+  margin-inline: auto;
+}
+
+.wl-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-6) var(--page-pad) 0;
+}
+
+.wl-crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.wl-crumbs li + li::before {
+  content: '/' / '';
+  margin-right: var(--space-2);
+}
+
+.wl-crumbs [aria-current='page'] {
+  color: var(--ink);
+}
+
+.wl-context__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.wl-page {
+  flex: 1;
+  padding: var(--space-12) var(--page-pad) var(--space-16);
+  outline: none;
+}
+
+/* While data is being checked the view is one short sentence. Reserving a screen keeps the footer out of sight, so it is
+   not seen and then pushed away when the view arrives. */
+.wl-loading {
+  min-height: 100dvh;
+}
+
+/* Between these widths the status chip and theme switcher fit beside the breadcrumb before the data and web fonts arrive,
+   and not after: give them their own row from the start so the page does not drop by a line. */
+@media (min-width: 1025px) and (max-width: 1500px) {
+  .wl-context__tools {
+    flex-basis: 100%;
+  }
+}
+
+.wl-footer {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-6) var(--page-pad) var(--space-8);
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-small);
+  color: var(--ink-muted);
+}
+
+.wl-footer p {
+  max-width: 78ch;
+}
+
+/* ---- page header --------------------------------------------------------------- */
+.wl-page-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
+  margin-bottom: var(--space-8);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--rule);
+}
+
+.wl-eyebrow {
+  margin: 0 0 var(--space-4);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.wl-page-header h1,
+.wl-notfound h1 {
+  max-width: 12em;
+  font-size: var(--fs-hero);
+  line-height: var(--lh-hero);
+}
+
+h1[tabindex='-1']:focus {
+  outline: none; /* programmatic focus target after navigation; the page change itself is the cue */
+}
+
+.wl-lede {
+  max-width: 54ch;
+  margin-top: var(--space-4);
+  font-size: var(--fs-lede);
+  color: var(--ink-muted);
+}
+
+.wl-scope {
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--accent);
+}
+
+.wl-scope__caption {
+  margin: 0 0 var(--space-3);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+
+.wl-scope__row {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-1) 0;
+  font-size: var(--fs-small);
+}
+
+.wl-scope dt {
+  color: var(--ink-muted);
+}
+
+.wl-scope dd {
+  color: var(--ink);
+}
+
+.wl-scope__source {
+  margin-top: var(--space-3);
+  font-size: var(--fs-small);
+}
+
+@media (min-width: 880px) {
+  .wl-page-header {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+    align-items: end;
+    column-gap: var(--space-12);
+  }
+}
+
+/* ---- collapsible nav at <= 1024 ----------------------------------------------- */
+@media (max-width: 1024px) {
+  .wl-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wl-rail {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+
+  .wl-rail__inner {
+    position: static;
+    height: auto;
+    gap: 0;
+    padding: var(--space-3) var(--page-pad);
+    overflow: visible;
+  }
+
+  .wl-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--target-min);
+    padding: 0 var(--space-4);
+    border: 1px solid color-mix(in srgb, var(--nav-ink) 50%, transparent);
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: inherit;
+    font-weight: 600;
+  }
+
+  .wl-nav {
+    display: none;
+  }
+
+  .wl-rail[data-open='true'] .wl-nav {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100dvh - 5rem);
+    padding: var(--space-4) var(--page-pad) var(--space-6);
+    overflow-y: auto;
+    background: var(--nav);
+    border-top: 1px solid color-mix(in srgb, var(--nav-ink) 20%, transparent);
+    box-shadow: var(--shadow-float);
+  }
+
+  .wl-rail__foot {
+    display: none;
+  }
+
+  .wl-page {
+    padding-top: var(--space-8);
+  }
+}
+
+@media (max-width: 640px) {
+  .wl-brand__tag,
+  .wl-crumbs {
+    display: none;
+  }
+
+  .wl-context {
+    padding-top: var(--space-4);
+  }
+
+  .wl-scope__row {
+    grid-template-columns: 5rem minmax(0, 1fr);
+  }
+}

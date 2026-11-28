@@ -1,0 +1,26 @@
+<!doctype html>
+<!--
+  DEVELOPMENT/TEST HARNESS ONLY. Not part of the production build (vite build only compiles the root index.html),
+  not linked from the app, and served only by `vite` dev. It exists so the dataset-mode UI (fixture, imported,
+  provisional) can be rendered and screenshotted while the real app has no way to enter those modes yet.
+  The production app has no mode override of any kind (ADR-002).
+  Usage: /harness/index.html?mode=fixture&path=/seasonal
+-->
+<html lang="en-GB" data-theme="editorial">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wardline harness</title>
+    <link rel="icon" href="data:," />
+    <script>
+      try {
+        var t = localStorage.getItem('wardline.theme');
+        if (t === 'editorial' || t === 'sage' || t === 'night' || t === 'blue') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

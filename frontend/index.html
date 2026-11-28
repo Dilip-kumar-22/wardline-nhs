@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB" data-theme="editorial">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Wardline: an educational research dashboard for NHS England Hospital Episode Statistics. Aggregate hospital activity only; not clinical software." />
+    <title>Wardline — Hospital admission research</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      /* Apply the saved theme before first paint to avoid a flash. Preference only; no data is stored. */
+      try {
+        var t = localStorage.getItem('wardline.theme');
+        if (t === 'editorial' || t === 'sage' || t === 'night' || t === 'blue') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* storage unavailable: keep the default theme */ }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Wardline needs JavaScript. It is a static, offline-capable research dashboard with no server component.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

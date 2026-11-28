@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wardline-pipeline"
+version = "0.1.0"
+license = { text = "MIT" }
+description = "Wardline data pipeline: reproducible, provenance-first ingestion of NHS England HES aggregate statistics."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy==2.5.5",
+  "openpyxl==3.1.5",
+  "xlrd==2.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+  "mypy==2.4.1",
+  "jsonschema==4.26.0",
+  "PyYAML==6.0.3",  # reads the CI workflow in tests/test_workflows.py
+  "types-openpyxl==3.1.5.20261122",
+  "types-jsonschema==4.26.0.20261006",
+  "types-PyYAML==6.0.12.20261122",
+]
+
+[project.scripts]
+wardline = "wardline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["wardline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "S", "PL"]
+ignore = [
+  "S101",    # assert is the pytest idiom
+  "PLR2004", # magic numbers in tests and exit codes are clearer inline
+]
+
+# Declarative, table-shaped modules carry long literal strings (definitions, validation messages) and many small
+# helper arguments. Wrapping those would hurt readability, so line-length and arity/complexity rules are relaxed
+# for THESE files only; everything else keeps the full rule set. Test files may carry long literal test data and
+# docstrings (E501 only).
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501", "S311", "PLR0912"]
+"wardline/schema.py" = ["E501", "PLR0913", "PLR0917"]
+"wardline/export.py" = ["E501"]
+"wardline/fetch.py" = ["E501", "PLR0913"]
+"wardline/forecast.py" = ["E501", "PLR0913", "PLR0917"]
+"wardline/ae_series.py" = ["E501"]
+"wardline/seasonal.py" = ["E501", "PLR0912", "PLR0915"]
+"wardline/series_export.py" = ["E501"]
+"wardline/validate.py" = ["E501", "PLR0912", "PLR0913", "PLR0915", "PLR0917"]
+"wardline/derive.py" = ["E501", "PLR0912", "PLR0913", "PLR0915", "PLR0917"]
+"wardline/normalize.py" = ["PLR0912", "PLR0913", "PLR0917"]
+# The handbook generator carries long prose strings (chapter text templates) and one large facts function.
+"handbook/*" = ["E501", "PLR0911", "PLR0912", "PLR0913", "PLR0915", "PLR0917", "PLR2004"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["wardline", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["xlrd", "xlrd.*"]
+ignore_missing_imports = true

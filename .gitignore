@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-pages/
+test-results/
+playwright-report/
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+.*/
+!/.github/
+# raw publisher files are downloaded locally and never committed (data/sources.json records them)
+data/raw/

@@ -1,0 +1,32 @@
+{
+ "assertions": [
+  {
+   "detail": "195 consecutive months from 2010-08 to 2026-10",
+   "id": "AE-CONTIGUOUS",
+   "status": "holds"
+  },
+  {
+   "detail": "137 reported months x 6 measures are whole non-negative numbers",
+   "id": "AE-REPORTED-WHOLE",
+   "status": "holds"
+  },
+  {
+   "detail": "Type 1 + 2 + 3/4 equals the published total via A&E in all 137 months",
+   "id": "AE-VIA-SUM",
+   "status": "holds"
+  },
+  {
+   "detail": "via A&E + other equals total emergency admissions in all 137 months",
+   "id": "AE-TOTAL-SUM",
+   "status": "holds"
+  },
+  {
+   "detail": "the file published 2026-11-12 ends with 2026-10",
+   "id": "AE-LAST-MONTH",
+   "status": "holds"
+  }
+ ],
+ "kind": "emergency-admissions-monthly",
+ "schema_version": "1.1",
+ "source_id": "NHSE-AE-MONTHLY-TIMESERIES-2026-10"
+}

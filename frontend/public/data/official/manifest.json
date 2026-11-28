@@ -1,0 +1,83 @@
+{
+ "coverage": {
+  "annual_years": [
+   "2016-17",
+   "2017-18",
+   "2018-19",
+   "2019-20",
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "2025-26"
+  ],
+  "fiscal_year": "2025-26",
+  "monthly": {
+   "from": "2025-04",
+   "measure": "FAE",
+   "months": 12,
+   "to": "2026-03"
+  }
+ },
+ "dataset_id": "wardline-official-2025-26-annual-summary-tables",
+ "files": [
+  {
+   "bytes": 10682,
+   "name": "definitions.json",
+   "rows": 8,
+   "sha256": "ABF248009DCD59EC2B55416C81C270ED6D47B963C5DCFEDB2EF8BF7CE9A274A7"
+  },
+  {
+   "bytes": 181345,
+   "name": "derived.json",
+   "rows": 343,
+   "sha256": "66EDB787A9B5AB583BEEC6026C307A6CF1E1D5BDD4E77EB9E53D240B88812838"
+  },
+  {
+   "bytes": 159519,
+   "name": "observations.json",
+   "rows": 378,
+   "sha256": "33EDD38E689CEEB956EFE5190B85D52E9AECDE4B032CB7978B6CE67B45BDF7A8"
+  },
+  {
+   "bytes": 9950,
+   "name": "validation.json",
+   "rows": 40,
+   "sha256": "E88A0E46A84287E3AEFE20A516B7CD2AEFA9CADC19425E68F015EB86AB45BB3A"
+  }
+ ],
+ "generated_at": "2026-11-27T06:29:50Z",
+ "limitations": [
+  "Only one fiscal year (2025-26) of monthly hospital episodes (FAE) is available, so recurrence, year-over-year monthly change, month-of-year profiles and forecasts of them are unavailable (MANUAL_DATA_ACQUISITION.md). The monthly emergency-admissions series is a separate measure and does not fill that gap.",
+  "The workbook does not state whether the annual release is final or provisional; its status is unconfirmed (SOURCES.md Q1).",
+  "Four relationships in the source do not reconcile (documented, sized, preserved; see validation).",
+  "Admission-method code definitions were not retrieved (SOURCES.md Q2); 'Other' is shown as published.",
+  "Aggregated hospital activity only. No patient-level data exists in this project."
+ ],
+ "mode": "official_final",
+ "parser_version": "wardline-pipeline 0.1.0",
+ "release_status_note": "Treated as final per the project specification; the workbook does not state final or provisional (SOURCES.md Q1).",
+ "release_status_verified": false,
+ "schema_version": "1.0",
+ "source": {
+  "accessed_utc": "2026-11-24T10:05:56Z",
+  "attachment_url": "https://files.digital.nhs.uk/94/B80261/hosp-epis-stat-admi-summary-tabs-2025-26.xlsx",
+  "bytes": 99129,
+  "filename": "hosp-epis-stat-admi-summary-tabs-2025-26.xlsx",
+  "geography": "England (NHS hospitals and NHS-funded independent-sector activity)",
+  "licence": "Open Government Licence v3.0",
+  "licence_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence",
+  "publication_title": "Hospital Admitted Patient Care and Adult Critical Care Activity: Summary table - 2025-26",
+  "publication_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
+  "release_date": "2026-09-24",
+  "sha256": "8E1C131D37DF0E5463C2C2836425B8D18A7B6AB2A23C1C599239B5144F255C8F",
+  "source_id": "NHS-ANNUAL-2526-SUMMARY-TABS"
+ },
+ "validation": {
+  "assertions": 40,
+  "documented_source_gaps": 4,
+  "hold": 36,
+  "unexpected_failures": []
+ }
+}

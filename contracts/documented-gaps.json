@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "description": "Known, expected non-reconciling relationships in ONE specific release of the NHS HES annual Summary Tables. These are facts about the SOURCE, preserved rather than corrected (SOURCES.md section 5). The validator applies them only to the file whose SHA-256 is named here, asserts that each gap is still exactly the documented size, and fails if a gap closes or changes.",
+  "applies_to": {
+    "source_id": "NHS-ANNUAL-2526-SUMMARY-TABS",
+    "sha256": "8E1C131D37DF0E5463C2C2836425B8D18A7B6AB2A23C1C599239B5144F255C8F"
+  },
+  "gaps": [
+    {
+      "id": "GAP-ST1-METHOD",
+      "relationship": "ST1: Elective + Emergency = FAE (FY 2025-26)",
+      "derived": { "kind": "residual_other", "period": "2025-26", "categories": { "admission_method": "other_residual" } },
+      "expected_gap": 1910553,
+      "measure": "FAE",
+      "cause": "ST1 publishes only Elective and Emergency. ST3 publishes an 'Other' column whose total equals this residual exactly, so the gap is the published 'Other' category.",
+      "cause_status": "explained by ST3 (asserted); code-level definition of 'Other' still unconfirmed (Q2)"
+    },
+    {
+      "id": "GAP-ST2-SEX",
+      "relationship": "ST2 Total = ST1 FCE headline (FY 2025-26)",
+      "derived": { "kind": "not_in_table", "period": "2025-26", "categories": { "table": "ST2" } },
+      "expected_gap": 28198,
+      "measure": "FCE",
+      "cause": "INFERENCE, not stated by the source: episodes whose sex is not recorded as male or female are in neither column (Male + Female = Total in every row).",
+      "cause_status": "inference"
+    },
+    {
+      "id": "GAP-ST4-IMD",
+      "relationship": "Sum of the ten ST4 IMD deciles = FAE headline (FY 2025-26)",
+      "derived": { "kind": "not_allocated", "period": "2025-26", "categories": { "table": "ST4" } },
+      "expected_gap": 577969,
+      "measure": "FAE",
+      "cause": "Not stated by the source: episodes not allocated to an IMD decile.",
+      "cause_status": "unexplained"
+    },
+    {
+      "id": "GAP-ST7-SEX",
+      "relationship": "ST7 Total = ST6 critical-care records (FY 2025-26)",
+      "derived": { "kind": "not_in_table", "period": "2025-26", "categories": { "table": "ST7" } },
+      "expected_gap": 1660,
+      "measure": "CC_RECORDS",
+      "cause": "INFERENCE, not stated by the source: same pattern as ST2 (Male + Female = Total).",
+      "cause_status": "inference"
+    }
+  ]
+}

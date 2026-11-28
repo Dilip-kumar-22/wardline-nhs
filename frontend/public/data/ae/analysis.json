@@ -1,0 +1,3347 @@
+{
+ "all_complete_years": [
+  "2016-17",
+  "2017-18",
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2022-23",
+  "2023-24",
+  "2024-25",
+  "2025-26"
+ ],
+ "disruption_window": [
+  "2020-03",
+  "2021-03"
+ ],
+ "extremes": {
+  "peak_month_counts": {
+   "11": 5,
+   "3": 1,
+   "7": 1
+  },
+  "trough_month_counts": {
+   "4": 1,
+   "8": 6
+  }
+ },
+ "fiscal_years": [
+  {
+   "affected": false,
+   "comparable": false,
+   "complete": false,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "months": 10,
+   "per_day": 15532.63,
+   "total": 4737453
+  },
+  {
+   "affected": false,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "months": 12,
+   "per_day": 15890.91,
+   "total": 5800183
+  },
+  {
+   "affected": false,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "months": 12,
+   "per_day": 16483.63,
+   "total": 6016526
+  },
+  {
+   "affected": false,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "months": 12,
+   "per_day": 17449.73,
+   "total": 6369153
+  },
+  {
+   "affected": true,
+   "comparable": true,
+   "complete": true,
+   "disrupted": true,
+   "fiscal_year": "2019-20",
+   "months": 12,
+   "per_day": 17502.55,
+   "total": 6405933
+  },
+  {
+   "affected": true,
+   "comparable": true,
+   "complete": true,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "months": 12,
+   "per_day": 14679.08,
+   "total": 5357866
+  },
+  {
+   "affected": true,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "months": 12,
+   "per_day": 16753.29,
+   "total": 6114952
+  },
+  {
+   "affected": false,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "months": 12,
+   "per_day": 16494.97,
+   "total": 6020665
+  },
+  {
+   "affected": false,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "months": 12,
+   "per_day": 17515.39,
+   "total": 6410632
+  },
+  {
+   "affected": false,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "months": 12,
+   "per_day": 17870.73,
+   "total": 6522815
+  },
+  {
+   "affected": false,
+   "comparable": true,
+   "complete": true,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "months": 12,
+   "per_day": 17674.38,
+   "total": 6451147
+  },
+  {
+   "affected": false,
+   "comparable": false,
+   "complete": false,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "months": 7,
+   "per_day": 17525.94,
+   "total": 3750551
+  }
+ ],
+ "kind": "emergency-admissions-monthly",
+ "matrix": [
+  {
+   "affected": false,
+   "count": 458790,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": null,
+   "month": 6,
+   "per_day": 15293.0,
+   "period": "2015-06",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 473914,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": null,
+   "month": 7,
+   "per_day": 15287.55,
+   "period": "2015-07",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 455432,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": null,
+   "month": 8,
+   "per_day": 14691.35,
+   "period": "2015-08",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 464195,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": null,
+   "month": 9,
+   "per_day": 15473.17,
+   "period": "2015-09",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 479987,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": null,
+   "month": 10,
+   "per_day": 15483.45,
+   "period": "2015-10",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 475564,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": null,
+   "month": 11,
+   "per_day": 15852.13,
+   "period": "2015-11",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 487798,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": 1.009969,
+   "month": 12,
+   "per_day": 15735.42,
+   "period": "2015-12",
+   "trend": 15580.11
+  },
+  {
+   "affected": false,
+   "count": 484833,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": 1.000512,
+   "month": 1,
+   "per_day": 15639.77,
+   "period": "2016-01",
+   "trend": 15631.78
+  },
+  {
+   "affected": false,
+   "count": 462864,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": 1.018298,
+   "month": 2,
+   "per_day": 15960.83,
+   "period": "2016-02",
+   "trend": 15674.02
+  },
+  {
+   "affected": false,
+   "count": 494076,
+   "disrupted": false,
+   "fiscal_year": "2015-16",
+   "index": 1.014478,
+   "month": 3,
+   "per_day": 15937.94,
+   "period": "2016-03",
+   "trend": 15710.47
+  },
+  {
+   "affected": false,
+   "count": 460209,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 0.974354,
+   "month": 4,
+   "per_day": 15340.3,
+   "period": "2016-04",
+   "trend": 15744.07
+  },
+  {
+   "affected": false,
+   "count": 493191,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 1.008158,
+   "month": 5,
+   "per_day": 15909.39,
+   "period": "2016-05",
+   "trend": 15780.65
+  },
+  {
+   "affected": false,
+   "count": 480210,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 1.012245,
+   "month": 6,
+   "per_day": 16007.0,
+   "period": "2016-06",
+   "trend": 15813.36
+  },
+  {
+   "affected": false,
+   "count": 490221,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 0.998524,
+   "month": 7,
+   "per_day": 15813.58,
+   "period": "2016-07",
+   "trend": 15836.96
+  },
+  {
+   "affected": false,
+   "count": 470554,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 0.957789,
+   "month": 8,
+   "per_day": 15179.16,
+   "period": "2016-08",
+   "trend": 15848.13
+  },
+  {
+   "affected": false,
+   "count": 475808,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 0.999359,
+   "month": 9,
+   "per_day": 15860.27,
+   "period": "2016-09",
+   "trend": 15870.44
+  },
+  {
+   "affected": false,
+   "count": 492983,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 0.999727,
+   "month": 10,
+   "per_day": 15902.68,
+   "period": "2016-10",
+   "trend": 15907.02
+  },
+  {
+   "affected": false,
+   "count": 489326,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 1.0233,
+   "month": 11,
+   "per_day": 16310.87,
+   "period": "2016-11",
+   "trend": 15939.47
+  },
+  {
+   "affected": false,
+   "count": 497915,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 1.005636,
+   "month": 12,
+   "per_day": 16061.77,
+   "period": "2016-12",
+   "trend": 15971.75
+  },
+  {
+   "affected": false,
+   "count": 492273,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 0.992537,
+   "month": 1,
+   "per_day": 15879.77,
+   "period": "2017-01",
+   "trend": 15999.17
+  },
+  {
+   "affected": false,
+   "count": 447688,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 0.997298,
+   "month": 2,
+   "per_day": 15988.86,
+   "period": "2017-02",
+   "trend": 16032.18
+  },
+  {
+   "affected": false,
+   "count": 509805,
+   "disrupted": false,
+   "fiscal_year": "2016-17",
+   "index": 1.023464,
+   "month": 3,
+   "per_day": 16445.32,
+   "period": "2017-03",
+   "trend": 16068.3
+  },
+  {
+   "affected": false,
+   "count": 471328,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 0.975182,
+   "month": 4,
+   "per_day": 15710.93,
+   "period": "2017-04",
+   "trend": 16110.76
+  },
+  {
+   "affected": false,
+   "count": 505843,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.009069,
+   "month": 5,
+   "per_day": 16317.52,
+   "period": "2017-05",
+   "trend": 16170.87
+  },
+  {
+   "affected": false,
+   "count": 491206,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.008562,
+   "month": 6,
+   "per_day": 16373.53,
+   "period": "2017-06",
+   "trend": 16234.54
+  },
+  {
+   "affected": false,
+   "count": 499259,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 0.987397,
+   "month": 7,
+   "per_day": 16105.13,
+   "period": "2017-07",
+   "trend": 16310.69
+  },
+  {
+   "affected": false,
+   "count": 486074,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 0.956114,
+   "month": 8,
+   "per_day": 15679.81,
+   "period": "2017-08",
+   "trend": 16399.51
+  },
+  {
+   "affected": false,
+   "count": 486799,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 0.985536,
+   "month": 9,
+   "per_day": 16226.63,
+   "period": "2017-09",
+   "trend": 16464.79
+  },
+  {
+   "affected": false,
+   "count": 513217,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.001465,
+   "month": 10,
+   "per_day": 16555.39,
+   "period": "2017-10",
+   "trend": 16531.18
+  },
+  {
+   "affected": false,
+   "count": 513019,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.029363,
+   "month": 11,
+   "per_day": 17100.63,
+   "period": "2017-11",
+   "trend": 16612.83
+  },
+  {
+   "affected": false,
+   "count": 520803,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.007166,
+   "month": 12,
+   "per_day": 16800.1,
+   "period": "2017-12",
+   "trend": 16680.56
+  },
+  {
+   "affected": false,
+   "count": 526045,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.01294,
+   "month": 1,
+   "per_day": 16969.19,
+   "period": "2018-01",
+   "trend": 16752.41
+  },
+  {
+   "affected": false,
+   "count": 476867,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.011604,
+   "month": 2,
+   "per_day": 17030.96,
+   "period": "2018-02",
+   "trend": 16835.61
+  },
+  {
+   "affected": false,
+   "count": 526066,
+   "disrupted": false,
+   "fiscal_year": "2017-18",
+   "index": 1.003526,
+   "month": 3,
+   "per_day": 16969.87,
+   "period": "2018-03",
+   "trend": 16910.25
+  },
+  {
+   "affected": false,
+   "count": 503393,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 0.9878,
+   "month": 4,
+   "per_day": 16779.77,
+   "period": "2018-04",
+   "trend": 16987.01
+  },
+  {
+   "affected": false,
+   "count": 533457,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 1.007746,
+   "month": 5,
+   "per_day": 17208.29,
+   "period": "2018-05",
+   "trend": 17076.02
+  },
+  {
+   "affected": false,
+   "count": 513254,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 0.997385,
+   "month": 6,
+   "per_day": 17108.47,
+   "period": "2018-06",
+   "trend": 17153.33
+  },
+  {
+   "affected": false,
+   "count": 529932,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 0.99175,
+   "month": 7,
+   "per_day": 17094.58,
+   "period": "2018-07",
+   "trend": 17236.78
+  },
+  {
+   "affected": false,
+   "count": 517299,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 0.962857,
+   "month": 8,
+   "per_day": 16687.06,
+   "period": "2018-08",
+   "trend": 17330.78
+  },
+  {
+   "affected": false,
+   "count": 510322,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 0.976886,
+   "month": 9,
+   "per_day": 17010.73,
+   "period": "2018-09",
+   "trend": 17413.22
+  },
+  {
+   "affected": false,
+   "count": 546022,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 1.006668,
+   "month": 10,
+   "per_day": 17613.61,
+   "period": "2018-10",
+   "trend": 17496.94
+  },
+  {
+   "affected": false,
+   "count": 545357,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 1.035234,
+   "month": 11,
+   "per_day": 18178.57,
+   "period": "2018-11",
+   "trend": 17559.87
+  },
+  {
+   "affected": false,
+   "count": 544903,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 0.998712,
+   "month": 12,
+   "per_day": 17577.52,
+   "period": "2018-12",
+   "trend": 17600.18
+  },
+  {
+   "affected": false,
+   "count": 564035,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 1.030614,
+   "month": 1,
+   "per_day": 18194.68,
+   "period": "2019-01",
+   "trend": 17654.21
+  },
+  {
+   "affected": false,
+   "count": 505722,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 1.020268,
+   "month": 2,
+   "per_day": 18061.5,
+   "period": "2019-02",
+   "trend": 17702.69
+  },
+  {
+   "affected": false,
+   "count": 555457,
+   "disrupted": false,
+   "fiscal_year": "2018-19",
+   "index": 1.009695,
+   "month": 3,
+   "per_day": 17917.97,
+   "period": "2019-03",
+   "trend": 17745.93
+  },
+  {
+   "affected": false,
+   "count": 535226,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 1.002514,
+   "month": 4,
+   "per_day": 17840.87,
+   "period": "2019-04",
+   "trend": 17796.12
+  },
+  {
+   "affected": false,
+   "count": 547382,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 0.989834,
+   "month": 5,
+   "per_day": 17657.48,
+   "period": "2019-05",
+   "trend": 17838.84
+  },
+  {
+   "affected": false,
+   "count": 528801,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 0.985838,
+   "month": 6,
+   "per_day": 17626.7,
+   "period": "2019-06",
+   "trend": 17879.92
+  },
+  {
+   "affected": false,
+   "count": 554069,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 0.998804,
+   "month": 7,
+   "per_day": 17873.19,
+   "period": "2019-07",
+   "trend": 17894.59
+  },
+  {
+   "affected": false,
+   "count": 529231,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 0.955382,
+   "month": 8,
+   "per_day": 17071.97,
+   "period": "2019-08",
+   "trend": 17869.27
+  },
+  {
+   "affected": true,
+   "count": 529903,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 0.999104,
+   "month": 9,
+   "per_day": 17663.43,
+   "period": "2019-09",
+   "trend": 17679.27
+  },
+  {
+   "affected": true,
+   "count": 563133,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 1.055026,
+   "month": 10,
+   "per_day": 18165.58,
+   "period": "2019-10",
+   "trend": 17218.13
+  },
+  {
+   "affected": true,
+   "count": 559556,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 1.115002,
+   "month": 11,
+   "per_day": 18651.87,
+   "period": "2019-11",
+   "trend": 16728.11
+  },
+  {
+   "affected": true,
+   "count": 560795,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 1.102978,
+   "month": 12,
+   "per_day": 18090.16,
+   "period": "2019-12",
+   "trend": 16401.21
+  },
+  {
+   "affected": true,
+   "count": 559058,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 1.115568,
+   "month": 1,
+   "per_day": 18034.13,
+   "period": "2020-01",
+   "trend": 16165.88
+  },
+  {
+   "affected": true,
+   "count": 510811,
+   "disrupted": false,
+   "fiscal_year": "2019-20",
+   "index": 1.102037,
+   "month": 2,
+   "per_day": 17614.17,
+   "period": "2020-02",
+   "trend": 15983.29
+  },
+  {
+   "affected": true,
+   "count": 427968,
+   "disrupted": true,
+   "fiscal_year": "2019-20",
+   "index": 0.871563,
+   "month": 3,
+   "per_day": 13805.42,
+   "period": "2020-03",
+   "trend": 15839.84
+  },
+  {
+   "affected": true,
+   "count": 326581,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 0.695101,
+   "month": 4,
+   "per_day": 10886.03,
+   "period": "2020-04",
+   "trend": 15661.07
+  },
+  {
+   "affected": true,
+   "count": 398406,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 0.834257,
+   "month": 5,
+   "per_day": 12851.81,
+   "period": "2020-05",
+   "trend": 15405.1
+  },
+  {
+   "affected": true,
+   "count": 437601,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 0.964522,
+   "month": 6,
+   "per_day": 14586.7,
+   "period": "2020-06",
+   "trend": 15123.25
+  },
+  {
+   "affected": true,
+   "count": 473226,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 1.028966,
+   "month": 7,
+   "per_day": 15265.35,
+   "period": "2020-07",
+   "trend": 14835.62
+  },
+  {
+   "affected": true,
+   "count": 474225,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 1.049375,
+   "month": 8,
+   "per_day": 15297.58,
+   "period": "2020-08",
+   "trend": 14577.81
+  },
+  {
+   "affected": true,
+   "count": 479855,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 1.09747,
+   "month": 9,
+   "per_day": 15995.17,
+   "period": "2020-09",
+   "trend": 14574.58
+  },
+  {
+   "affected": true,
+   "count": 481846,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 1.040962,
+   "month": 10,
+   "per_day": 15543.42,
+   "period": "2020-10",
+   "trend": 14931.79
+  },
+  {
+   "affected": true,
+   "count": 453916,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 0.983617,
+   "month": 11,
+   "per_day": 15130.53,
+   "period": "2020-11",
+   "trend": 15382.55
+  },
+  {
+   "affected": true,
+   "count": 460260,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 0.944831,
+   "month": 12,
+   "per_day": 14847.1,
+   "period": "2020-12",
+   "trend": 15714.03
+  },
+  {
+   "affected": true,
+   "count": 445600,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 0.902345,
+   "month": 1,
+   "per_day": 14374.19,
+   "period": "2021-01",
+   "trend": 15929.81
+  },
+  {
+   "affected": true,
+   "count": 422424,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 0.939995,
+   "month": 2,
+   "per_day": 15086.57,
+   "period": "2021-02",
+   "trend": 16049.64
+  },
+  {
+   "affected": true,
+   "count": 503926,
+   "disrupted": true,
+   "fiscal_year": "2020-21",
+   "index": 1.007959,
+   "month": 3,
+   "per_day": 16255.68,
+   "period": "2021-03",
+   "trend": 16127.32
+  },
+  {
+   "affected": true,
+   "count": 510262,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.049103,
+   "month": 4,
+   "per_day": 17008.73,
+   "period": "2021-04",
+   "trend": 16212.64
+  },
+  {
+   "affected": true,
+   "count": 543965,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.074356,
+   "month": 5,
+   "per_day": 17547.26,
+   "period": "2021-05",
+   "trend": 16332.81
+  },
+  {
+   "affected": true,
+   "count": 535402,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.084405,
+   "month": 6,
+   "per_day": 17846.73,
+   "period": "2021-06",
+   "trend": 16457.63
+  },
+  {
+   "affected": true,
+   "count": 532712,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.03753,
+   "month": 7,
+   "per_day": 17184.26,
+   "period": "2021-07",
+   "trend": 16562.67
+  },
+  {
+   "affected": true,
+   "count": 503886,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 0.974986,
+   "month": 8,
+   "per_day": 16254.39,
+   "period": "2021-08",
+   "trend": 16671.4
+  },
+  {
+   "affected": true,
+   "count": 507086,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.009661,
+   "month": 9,
+   "per_day": 16902.87,
+   "period": "2021-09",
+   "trend": 16741.13
+  },
+  {
+   "affected": false,
+   "count": 517183,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 0.998244,
+   "month": 10,
+   "per_day": 16683.32,
+   "period": "2021-10",
+   "trend": 16712.68
+  },
+  {
+   "affected": false,
+   "count": 506242,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.014408,
+   "month": 11,
+   "per_day": 16874.73,
+   "period": "2021-11",
+   "trend": 16635.05
+  },
+  {
+   "affected": false,
+   "count": 499055,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 0.972438,
+   "month": 12,
+   "per_day": 16098.55,
+   "period": "2021-12",
+   "trend": 16554.83
+  },
+  {
+   "affected": false,
+   "count": 484952,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 0.950285,
+   "month": 1,
+   "per_day": 15643.61,
+   "period": "2022-01",
+   "trend": 16462.03
+  },
+  {
+   "affected": false,
+   "count": 459952,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.00257,
+   "month": 2,
+   "per_day": 16426.86,
+   "period": "2022-02",
+   "trend": 16384.75
+  },
+  {
+   "affected": false,
+   "count": 514255,
+   "disrupted": false,
+   "fiscal_year": "2021-22",
+   "index": 1.01597,
+   "month": 3,
+   "per_day": 16588.87,
+   "period": "2022-03",
+   "trend": 16328.11
+  },
+  {
+   "affected": false,
+   "count": 479779,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 0.981927,
+   "month": 4,
+   "per_day": 15992.63,
+   "period": "2022-04",
+   "trend": 16286.99
+  },
+  {
+   "affected": false,
+   "count": 517711,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 1.025443,
+   "month": 5,
+   "per_day": 16700.35,
+   "period": "2022-05",
+   "trend": 16285.99
+  },
+  {
+   "affected": false,
+   "count": 503048,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 1.027241,
+   "month": 6,
+   "per_day": 16768.27,
+   "period": "2022-06",
+   "trend": 16323.6
+  },
+  {
+   "affected": false,
+   "count": 497099,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 0.978945,
+   "month": 7,
+   "per_day": 16035.45,
+   "period": "2022-07",
+   "trend": 16380.34
+  },
+  {
+   "affected": false,
+   "count": 482009,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 0.946269,
+   "month": 8,
+   "per_day": 15548.68,
+   "period": "2022-08",
+   "trend": 16431.57
+  },
+  {
+   "affected": false,
+   "count": 487477,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 0.986312,
+   "month": 9,
+   "per_day": 16249.23,
+   "period": "2022-09",
+   "trend": 16474.74
+  },
+  {
+   "affected": false,
+   "count": 506847,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 0.990089,
+   "month": 10,
+   "per_day": 16349.9,
+   "period": "2022-10",
+   "trend": 16513.57
+  },
+  {
+   "affected": false,
+   "count": 515525,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 1.038726,
+   "month": 11,
+   "per_day": 17184.17,
+   "period": "2022-11",
+   "trend": 16543.51
+  },
+  {
+   "affected": false,
+   "count": 517444,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 1.00638,
+   "month": 12,
+   "per_day": 16691.74,
+   "period": "2022-12",
+   "trend": 16585.92
+  },
+  {
+   "affected": false,
+   "count": 508779,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 0.984905,
+   "month": 1,
+   "per_day": 16412.23,
+   "period": "2023-01",
+   "trend": 16663.76
+  },
+  {
+   "affected": false,
+   "count": 472856,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 1.006986,
+   "month": 2,
+   "per_day": 16887.71,
+   "period": "2023-02",
+   "trend": 16770.56
+  },
+  {
+   "affected": false,
+   "count": 532091,
+   "disrupted": false,
+   "fiscal_year": "2022-23",
+   "index": 1.017217,
+   "month": 3,
+   "per_day": 17164.23,
+   "period": "2023-03",
+   "trend": 16873.71
+  },
+  {
+   "affected": false,
+   "count": 490473,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 0.963163,
+   "month": 4,
+   "per_day": 16349.1,
+   "period": "2023-04",
+   "trend": 16974.38
+  },
+  {
+   "affected": false,
+   "count": 528935,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 0.999637,
+   "month": 5,
+   "per_day": 17062.42,
+   "period": "2023-05",
+   "trend": 17068.62
+  },
+  {
+   "affected": false,
+   "count": 522723,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 1.016123,
+   "month": 6,
+   "per_day": 17424.1,
+   "period": "2023-06",
+   "trend": 17147.64
+  },
+  {
+   "affected": false,
+   "count": 534682,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 0.999872,
+   "month": 7,
+   "per_day": 17247.81,
+   "period": "2023-07",
+   "trend": 17250.02
+  },
+  {
+   "affected": false,
+   "count": 523881,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 0.973027,
+   "month": 8,
+   "per_day": 16899.39,
+   "period": "2023-08",
+   "trend": 17367.85
+  },
+  {
+   "affected": false,
+   "count": 521228,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 0.994554,
+   "month": 9,
+   "per_day": 17374.27,
+   "period": "2023-09",
+   "trend": 17469.41
+  },
+  {
+   "affected": false,
+   "count": 546871,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 1.002817,
+   "month": 10,
+   "per_day": 17641.0,
+   "period": "2023-10",
+   "trend": 17591.44
+  },
+  {
+   "affected": false,
+   "count": 544643,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 1.024882,
+   "month": 11,
+   "per_day": 18154.77,
+   "period": "2023-11",
+   "trend": 17714.0
+  },
+  {
+   "affected": false,
+   "count": 546143,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 0.990765,
+   "month": 12,
+   "per_day": 17617.52,
+   "period": "2023-12",
+   "trend": 17781.73
+  },
+  {
+   "affected": false,
+   "count": 556254,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 1.00664,
+   "month": 1,
+   "per_day": 17943.68,
+   "period": "2024-01",
+   "trend": 17825.31
+  },
+  {
+   "affected": false,
+   "count": 527343,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 1.018635,
+   "month": 2,
+   "per_day": 18184.24,
+   "period": "2024-02",
+   "trend": 17851.57
+  },
+  {
+   "affected": false,
+   "count": 567456,
+   "disrupted": false,
+   "fiscal_year": "2023-24",
+   "index": 1.024502,
+   "month": 3,
+   "per_day": 18305.03,
+   "period": "2024-03",
+   "trend": 17867.25
+  },
+  {
+   "affected": false,
+   "count": 544113,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 1.01278,
+   "month": 4,
+   "per_day": 18137.1,
+   "period": "2024-04",
+   "trend": 17908.24
+  },
+  {
+   "affected": false,
+   "count": 564693,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 1.015021,
+   "month": 5,
+   "per_day": 18215.9,
+   "period": "2024-05",
+   "trend": 17946.34
+  },
+  {
+   "affected": false,
+   "count": 536884,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 0.996142,
+   "month": 6,
+   "per_day": 17896.13,
+   "period": "2024-06",
+   "trend": 17965.45
+  },
+  {
+   "affected": false,
+   "count": 552468,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 0.992067,
+   "month": 7,
+   "per_day": 17821.55,
+   "period": "2024-07",
+   "trend": 17964.06
+  },
+  {
+   "affected": false,
+   "count": 525633,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 0.945431,
+   "month": 8,
+   "per_day": 16955.9,
+   "period": "2024-08",
+   "trend": 17934.57
+  },
+  {
+   "affected": false,
+   "count": 530824,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 0.988876,
+   "month": 9,
+   "per_day": 17694.13,
+   "period": "2024-09",
+   "trend": 17893.18
+  },
+  {
+   "affected": false,
+   "count": 567448,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 1.025525,
+   "month": 10,
+   "per_day": 18304.77,
+   "period": "2024-10",
+   "trend": 17849.18
+  },
+  {
+   "affected": false,
+   "count": 552161,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 1.033962,
+   "month": 11,
+   "per_day": 18405.37,
+   "period": "2024-11",
+   "trend": 17800.82
+  },
+  {
+   "affected": false,
+   "count": 552592,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 1.002944,
+   "month": 12,
+   "per_day": 17825.55,
+   "period": "2024-12",
+   "trend": 17773.22
+  },
+  {
+   "affected": false,
+   "count": 548775,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 0.995569,
+   "month": 1,
+   "per_day": 17702.42,
+   "period": "2025-01",
+   "trend": 17781.21
+  },
+  {
+   "affected": false,
+   "count": 496095,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 0.995848,
+   "month": 2,
+   "per_day": 17717.68,
+   "period": "2025-02",
+   "trend": 17791.55
+  },
+  {
+   "affected": false,
+   "count": 551129,
+   "disrupted": false,
+   "fiscal_year": "2024-25",
+   "index": 0.99883,
+   "month": 3,
+   "per_day": 17778.35,
+   "period": "2025-03",
+   "trend": 17799.18
+  },
+  {
+   "affected": false,
+   "count": 528230,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 0.989915,
+   "month": 4,
+   "per_day": 17607.67,
+   "period": "2025-04",
+   "trend": 17787.04
+  },
+  {
+   "affected": false,
+   "count": 545128,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 0.991253,
+   "month": 5,
+   "per_day": 17584.77,
+   "period": "2025-05",
+   "trend": 17739.94
+  },
+  {
+   "affected": false,
+   "count": 535941,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.009442,
+   "month": 6,
+   "per_day": 17864.7,
+   "period": "2025-06",
+   "trend": 17697.6
+  },
+  {
+   "affected": false,
+   "count": 559392,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.020635,
+   "month": 7,
+   "per_day": 18044.9,
+   "period": "2025-07",
+   "trend": 17680.07
+  },
+  {
+   "affected": false,
+   "count": 526399,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 0.96088,
+   "month": 8,
+   "per_day": 16980.61,
+   "period": "2025-08",
+   "trend": 17671.94
+  },
+  {
+   "affected": false,
+   "count": 535580,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.010276,
+   "month": 9,
+   "per_day": 17852.67,
+   "period": "2025-09",
+   "trend": 17671.07
+  },
+  {
+   "affected": false,
+   "count": 553499,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.010389,
+   "month": 10,
+   "per_day": 17854.81,
+   "period": "2025-10",
+   "trend": 17671.22
+  },
+  {
+   "affected": false,
+   "count": 531747,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.004146,
+   "month": 11,
+   "per_day": 17724.9,
+   "period": "2025-11",
+   "trend": 17651.72
+  },
+  {
+   "affected": false,
+   "count": 542188,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 0.991822,
+   "month": 12,
+   "per_day": 17489.94,
+   "period": "2025-12",
+   "trend": 17634.15
+  },
+  {
+   "affected": false,
+   "count": 546136,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.000087,
+   "month": 1,
+   "per_day": 17617.29,
+   "period": "2026-01",
+   "trend": 17615.75
+  },
+  {
+   "affected": false,
+   "count": 493015,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.001172,
+   "month": 2,
+   "per_day": 17607.68,
+   "period": "2026-02",
+   "trend": 17587.07
+  },
+  {
+   "affected": false,
+   "count": 553892,
+   "disrupted": false,
+   "fiscal_year": "2025-26",
+   "index": 1.016588,
+   "month": 3,
+   "per_day": 17867.48,
+   "period": "2026-03",
+   "trend": 17575.94
+  },
+  {
+   "affected": false,
+   "count": 525660,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "index": 0.996676,
+   "month": 4,
+   "per_day": 17522.0,
+   "period": "2026-04",
+   "trend": 17580.44
+  },
+  {
+   "affected": false,
+   "count": 533280,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "index": null,
+   "month": 5,
+   "per_day": 17202.58,
+   "period": "2026-05",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 534753,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "index": null,
+   "month": 6,
+   "per_day": 17825.1,
+   "period": "2026-06",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 546932,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "index": null,
+   "month": 7,
+   "per_day": 17642.97,
+   "period": "2026-07",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 517521,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "index": null,
+   "month": 8,
+   "per_day": 16694.23,
+   "period": "2026-08",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 536158,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "index": null,
+   "month": 9,
+   "per_day": 17871.93,
+   "period": "2026-09",
+   "trend": null
+  },
+  {
+   "affected": false,
+   "count": 556247,
+   "disrupted": false,
+   "fiscal_year": "2026-27",
+   "index": null,
+   "month": 10,
+   "per_day": 17943.45,
+   "period": "2026-10",
+   "trend": null
+  }
+ ],
+ "measure": "EA_TOTAL",
+ "method": "per-day admissions divided by their centred 2x12-month moving average",
+ "month_profile": [
+  {
+   "max": 1.01278,
+   "mean": 0.983589,
+   "min": 0.963163,
+   "month": 4,
+   "years": 7,
+   "years_above_1": 1
+  },
+  {
+   "max": 1.025443,
+   "mean": 1.008047,
+   "min": 0.991253,
+   "month": 5,
+   "years": 7,
+   "years_above_1": 5
+  },
+  {
+   "max": 1.027241,
+   "mean": 1.009591,
+   "min": 0.996142,
+   "month": 6,
+   "years": 7,
+   "years_above_1": 5
+  },
+  {
+   "max": 1.020635,
+   "mean": 0.995599,
+   "min": 0.978945,
+   "month": 7,
+   "years": 7,
+   "years_above_1": 1
+  },
+  {
+   "max": 0.973027,
+   "mean": 0.957481,
+   "min": 0.945431,
+   "month": 8,
+   "years": 7,
+   "years_above_1": 0
+  },
+  {
+   "max": 1.010276,
+   "mean": 0.991686,
+   "min": 0.976886,
+   "month": 9,
+   "years": 7,
+   "years_above_1": 1
+  },
+  {
+   "max": 1.025525,
+   "mean": 1.00524,
+   "min": 0.990089,
+   "month": 10,
+   "years": 7,
+   "years_above_1": 5
+  },
+  {
+   "max": 1.038726,
+   "mean": 1.027088,
+   "min": 1.004146,
+   "month": 11,
+   "years": 7,
+   "years_above_1": 7
+  },
+  {
+   "max": 1.007166,
+   "mean": 1.000489,
+   "min": 0.990765,
+   "month": 12,
+   "years": 7,
+   "years_above_1": 4
+  },
+  {
+   "max": 1.030614,
+   "mean": 1.003327,
+   "min": 0.984905,
+   "month": 1,
+   "years": 7,
+   "years_above_1": 4
+  },
+  {
+   "max": 1.020268,
+   "mean": 1.007402,
+   "min": 0.995848,
+   "month": 2,
+   "years": 7,
+   "years_above_1": 5
+  },
+  {
+   "max": 1.024502,
+   "mean": 1.013403,
+   "min": 0.99883,
+   "month": 3,
+   "years": 7,
+   "years_above_1": 6
+  }
+ ],
+ "month_profile_all_years": [
+  {
+   "max": 1.049103,
+   "mean": 0.963184,
+   "min": 0.695101,
+   "month": 4,
+   "years": 10,
+   "years_above_1": 3
+  },
+  {
+   "max": 1.074356,
+   "mean": 0.995477,
+   "min": 0.834257,
+   "month": 5,
+   "years": 10,
+   "years_above_1": 6
+  },
+  {
+   "max": 1.084405,
+   "mean": 1.01019,
+   "min": 0.964522,
+   "month": 6,
+   "years": 10,
+   "years_above_1": 6
+  },
+  {
+   "max": 1.03753,
+   "mean": 1.003449,
+   "min": 0.978945,
+   "month": 7,
+   "years": 10,
+   "years_above_1": 3
+  },
+  {
+   "max": 1.049375,
+   "mean": 0.968211,
+   "min": 0.945431,
+   "month": 8,
+   "years": 10,
+   "years_above_1": 1
+  },
+  {
+   "max": 1.09747,
+   "mean": 1.004803,
+   "min": 0.976886,
+   "month": 9,
+   "years": 10,
+   "years_above_1": 3
+  },
+  {
+   "max": 1.055026,
+   "mean": 1.013091,
+   "min": 0.990089,
+   "month": 10,
+   "years": 10,
+   "years_above_1": 7
+  },
+  {
+   "max": 1.115002,
+   "mean": 1.030264,
+   "min": 0.983617,
+   "month": 11,
+   "years": 10,
+   "years_above_1": 9
+  },
+  {
+   "max": 1.102978,
+   "mean": 1.002367,
+   "min": 0.944831,
+   "month": 12,
+   "years": 10,
+   "years_above_1": 5
+  },
+  {
+   "max": 1.115568,
+   "mean": 0.999149,
+   "min": 0.902345,
+   "month": 1,
+   "years": 10,
+   "years_above_1": 5
+  },
+  {
+   "max": 1.102037,
+   "mean": 1.009641,
+   "min": 0.939995,
+   "month": 2,
+   "years": 10,
+   "years_above_1": 7
+  },
+  {
+   "max": 1.024502,
+   "mean": 0.998931,
+   "min": 0.871563,
+   "month": 3,
+   "years": 10,
+   "years_above_1": 8
+  }
+ ],
+ "primary_years": [
+  "2016-17",
+  "2017-18",
+  "2018-19",
+  "2022-23",
+  "2023-24",
+  "2024-25",
+  "2025-26"
+ ],
+ "schema_version": "1.1",
+ "season_profile": [
+  {
+   "max": 1.016429,
+   "mean": 1.001007,
+   "min": 0.974137,
+   "season": "DJF",
+   "years": 9,
+   "years_above_1": 4
+  },
+  {
+   "max": 1.017478,
+   "mean": 1.001893,
+   "min": 0.993373,
+   "season": "MAM",
+   "years": 8,
+   "years_above_1": 4
+  },
+  {
+   "max": 0.99686,
+   "mean": 0.986357,
+   "min": 0.9777,
+   "season": "JJA",
+   "years": 8,
+   "years_above_1": 0
+  },
+  {
+   "max": 1.016186,
+   "mean": 1.008007,
+   "min": 1.004912,
+   "season": "SON",
+   "years": 7,
+   "years_above_1": 7
+  }
+ ],
+ "seasons": [
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": null,
+   "months": [
+    "2015-06",
+    "2015-07",
+    "2015-08"
+   ],
+   "per_day": 15088.43,
+   "season": "JJA",
+   "season_year": 2015,
+   "total": 1388136
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": null,
+   "months": [
+    "2015-09",
+    "2015-10",
+    "2015-11"
+   ],
+   "per_day": 15601.6,
+   "season": "SON",
+   "season_year": 2015,
+   "total": 1419746
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.009409,
+   "months": [
+    "2015-12",
+    "2016-01",
+    "2016-02"
+   ],
+   "per_day": 15774.67,
+   "season": "DJF",
+   "season_year": 2016,
+   "total": 1435495
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.999261,
+   "months": [
+    "2016-03",
+    "2016-04",
+    "2016-05"
+   ],
+   "per_day": 15733.43,
+   "season": "MAM",
+   "season_year": 2016,
+   "total": 1447476
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.989253,
+   "months": [
+    "2016-06",
+    "2016-07",
+    "2016-08"
+   ],
+   "per_day": 15662.88,
+   "season": "JJA",
+   "season_year": 2016,
+   "total": 1440985
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.007394,
+   "months": [
+    "2016-09",
+    "2016-10",
+    "2016-11"
+   ],
+   "per_day": 16023.26,
+   "season": "SON",
+   "season_year": 2016,
+   "total": 1458117
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.998525,
+   "months": [
+    "2016-12",
+    "2017-01",
+    "2017-02"
+   ],
+   "per_day": 15976.4,
+   "season": "DJF",
+   "season_year": 2017,
+   "total": 1437876
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.002859,
+   "months": [
+    "2017-03",
+    "2017-04",
+    "2017-05"
+   ],
+   "per_day": 16162.78,
+   "season": "MAM",
+   "season_year": 2017,
+   "total": 1486976
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.983669,
+   "months": [
+    "2017-06",
+    "2017-07",
+    "2017-08"
+   ],
+   "per_day": 16049.34,
+   "season": "JJA",
+   "season_year": 2017,
+   "total": 1476539
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.005476,
+   "months": [
+    "2017-09",
+    "2017-10",
+    "2017-11"
+   ],
+   "per_day": 16626.76,
+   "season": "SON",
+   "season_year": 2017,
+   "total": 1513035
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.010542,
+   "months": [
+    "2017-12",
+    "2018-01",
+    "2018-02"
+   ],
+   "per_day": 16930.17,
+   "season": "DJF",
+   "season_year": 2018,
+   "total": 1523715
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.999828,
+   "months": [
+    "2018-03",
+    "2018-04",
+    "2018-05"
+   ],
+   "per_day": 16988.22,
+   "season": "MAM",
+   "season_year": 2018,
+   "total": 1562916
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.983792,
+   "months": [
+    "2018-06",
+    "2018-07",
+    "2018-08"
+   ],
+   "per_day": 16961.79,
+   "season": "JJA",
+   "season_year": 2018,
+   "total": 1560485
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.006348,
+   "months": [
+    "2018-09",
+    "2018-10",
+    "2018-11"
+   ],
+   "per_day": 17601.11,
+   "season": "SON",
+   "season_year": 2018,
+   "total": 1601701
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.016429,
+   "months": [
+    "2018-12",
+    "2019-01",
+    "2019-02"
+   ],
+   "per_day": 17940.67,
+   "season": "DJF",
+   "season_year": 2019,
+   "total": 1614660
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.000644,
+   "months": [
+    "2019-03",
+    "2019-04",
+    "2019-05"
+   ],
+   "per_day": 17805.05,
+   "season": "MAM",
+   "season_year": 2019,
+   "total": 1638065
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.979955,
+   "months": [
+    "2019-06",
+    "2019-07",
+    "2019-08"
+   ],
+   "per_day": 17522.84,
+   "season": "JJA",
+   "season_year": 2019,
+   "total": 1612101
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.055306,
+   "months": [
+    "2019-09",
+    "2019-10",
+    "2019-11"
+   ],
+   "per_day": 18160.35,
+   "season": "SON",
+   "season_year": 2019,
+   "total": 1652592
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.106965,
+   "months": [
+    "2019-12",
+    "2020-01",
+    "2020-02"
+   ],
+   "per_day": 17919.38,
+   "season": "DJF",
+   "season_year": 2020,
+   "total": 1630664
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": true,
+   "index": 0.80154,
+   "months": [
+    "2020-03",
+    "2020-04",
+    "2020-05"
+   ],
+   "per_day": 12532.12,
+   "season": "MAM",
+   "season_year": 2020,
+   "total": 1152955
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": true,
+   "index": 1.014308,
+   "months": [
+    "2020-06",
+    "2020-07",
+    "2020-08"
+   ],
+   "per_day": 15054.91,
+   "season": "JJA",
+   "season_year": 2020,
+   "total": 1385052
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": true,
+   "index": 1.039672,
+   "months": [
+    "2020-09",
+    "2020-10",
+    "2020-11"
+   ],
+   "per_day": 15556.23,
+   "season": "SON",
+   "season_year": 2020,
+   "total": 1415617
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": true,
+   "index": 0.928643,
+   "months": [
+    "2020-12",
+    "2021-01",
+    "2021-02"
+   ],
+   "per_day": 14758.71,
+   "season": "DJF",
+   "season_year": 2021,
+   "total": 1328284
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": true,
+   "index": 1.043888,
+   "months": [
+    "2021-03",
+    "2021-04",
+    "2021-05"
+   ],
+   "per_day": 16936.45,
+   "season": "MAM",
+   "season_year": 2021,
+   "total": 1558153
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.031506,
+   "months": [
+    "2021-06",
+    "2021-07",
+    "2021-08"
+   ],
+   "per_day": 17086.96,
+   "season": "JJA",
+   "season_year": 2021,
+   "total": 1572000
+  },
+  {
+   "affected": true,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.007327,
+   "months": [
+    "2021-09",
+    "2021-10",
+    "2021-11"
+   ],
+   "per_day": 16818.8,
+   "season": "SON",
+   "season_year": 2021,
+   "total": 1530511
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.974137,
+   "months": [
+    "2021-12",
+    "2022-01",
+    "2022-02"
+   ],
+   "per_day": 16043.99,
+   "season": "DJF",
+   "season_year": 2022,
+   "total": 1443959
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.008067,
+   "months": [
+    "2022-03",
+    "2022-04",
+    "2022-05"
+   ],
+   "per_day": 16432.01,
+   "season": "MAM",
+   "season_year": 2022,
+   "total": 1511745
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.983595,
+   "months": [
+    "2022-06",
+    "2022-07",
+    "2022-08"
+   ],
+   "per_day": 16110.39,
+   "season": "JJA",
+   "season_year": 2022,
+   "total": 1482156
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.004912,
+   "months": [
+    "2022-09",
+    "2022-10",
+    "2022-11"
+   ],
+   "per_day": 16591.75,
+   "season": "SON",
+   "season_year": 2022,
+   "total": 1509849
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.999176,
+   "months": [
+    "2022-12",
+    "2023-01",
+    "2023-02"
+   ],
+   "per_day": 16656.43,
+   "season": "DJF",
+   "season_year": 2023,
+   "total": 1499079
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.993631,
+   "months": [
+    "2023-03",
+    "2023-04",
+    "2023-05"
+   ],
+   "per_day": 16864.12,
+   "season": "MAM",
+   "season_year": 2023,
+   "total": 1551499
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.996033,
+   "months": [
+    "2023-06",
+    "2023-07",
+    "2023-08"
+   ],
+   "per_day": 17187.89,
+   "season": "JJA",
+   "season_year": 2023,
+   "total": 1581286
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.007437,
+   "months": [
+    "2023-09",
+    "2023-10",
+    "2023-11"
+   ],
+   "per_day": 17722.44,
+   "season": "SON",
+   "season_year": 2023,
+   "total": 1612742
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.005073,
+   "months": [
+    "2023-12",
+    "2024-01",
+    "2024-02"
+   ],
+   "per_day": 17909.23,
+   "season": "DJF",
+   "season_year": 2024,
+   "total": 1629740
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.017478,
+   "months": [
+    "2024-03",
+    "2024-04",
+    "2024-05"
+   ],
+   "per_day": 18220.24,
+   "season": "MAM",
+   "season_year": 2024,
+   "total": 1676262
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.9777,
+   "months": [
+    "2024-06",
+    "2024-07",
+    "2024-08"
+   ],
+   "per_day": 17554.18,
+   "season": "JJA",
+   "season_year": 2024,
+   "total": 1614985
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.016186,
+   "months": [
+    "2024-09",
+    "2024-10",
+    "2024-11"
+   ],
+   "per_day": 18136.63,
+   "season": "SON",
+   "season_year": 2024,
+   "total": 1650433
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.998195,
+   "months": [
+    "2024-12",
+    "2025-01",
+    "2025-02"
+   ],
+   "per_day": 17749.58,
+   "season": "DJF",
+   "season_year": 2025,
+   "total": 1597462
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.993373,
+   "months": [
+    "2025-03",
+    "2025-04",
+    "2025-05"
+   ],
+   "per_day": 17657.47,
+   "season": "MAM",
+   "season_year": 2025,
+   "total": 1624487
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.99686,
+   "months": [
+    "2025-06",
+    "2025-07",
+    "2025-08"
+   ],
+   "per_day": 17627.52,
+   "season": "JJA",
+   "season_year": 2025,
+   "total": 1621732
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 1.008295,
+   "months": [
+    "2025-09",
+    "2025-10",
+    "2025-11"
+   ],
+   "per_day": 17811.27,
+   "season": "SON",
+   "season_year": 2025,
+   "total": 1620826
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": 0.997574,
+   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02"
+   ],
+   "per_day": 17570.43,
+   "season": "DJF",
+   "season_year": 2026,
+   "total": 1581339
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": null,
+   "months": [
+    "2026-03",
+    "2026-04",
+    "2026-05"
+   ],
+   "per_day": 17530.78,
+   "season": "MAM",
+   "season_year": 2026,
+   "total": 1612832
+  },
+  {
+   "affected": false,
+   "complete": true,
+   "disrupted": false,
+   "index": null,
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "per_day": 17382.67,
+   "season": "JJA",
+   "season_year": 2026,
+   "total": 1599206
+  },
+  {
+   "affected": false,
+   "complete": false,
+   "disrupted": false,
+   "index": null,
+   "months": [
+    "2026-09",
+    "2026-10"
+   ],
+   "per_day": 17908.28,
+   "season": "SON",
+   "season_year": 2026,
+   "total": 1092405
+  }
+ ],
+ "source_id": "NHSE-AE-MONTHLY-TIMESERIES-2026-10",
+ "year_on_year": [
+  {
+   "count_pct": 4.67,
+   "disrupted": false,
+   "per_day_pct": 4.67,
+   "period": "2016-06"
+  },
+  {
+   "count_pct": 3.44,
+   "disrupted": false,
+   "per_day_pct": 3.44,
+   "period": "2016-07"
+  },
+  {
+   "count_pct": 3.32,
+   "disrupted": false,
+   "per_day_pct": 3.32,
+   "period": "2016-08"
+  },
+  {
+   "count_pct": 2.5,
+   "disrupted": false,
+   "per_day_pct": 2.5,
+   "period": "2016-09"
+  },
+  {
+   "count_pct": 2.71,
+   "disrupted": false,
+   "per_day_pct": 2.71,
+   "period": "2016-10"
+  },
+  {
+   "count_pct": 2.89,
+   "disrupted": false,
+   "per_day_pct": 2.89,
+   "period": "2016-11"
+  },
+  {
+   "count_pct": 2.07,
+   "disrupted": false,
+   "per_day_pct": 2.07,
+   "period": "2016-12"
+  },
+  {
+   "count_pct": 1.53,
+   "disrupted": false,
+   "per_day_pct": 1.53,
+   "period": "2017-01"
+  },
+  {
+   "count_pct": -3.28,
+   "disrupted": false,
+   "per_day_pct": 0.18,
+   "period": "2017-02"
+  },
+  {
+   "count_pct": 3.18,
+   "disrupted": false,
+   "per_day_pct": 3.18,
+   "period": "2017-03"
+  },
+  {
+   "count_pct": 2.42,
+   "disrupted": false,
+   "per_day_pct": 2.42,
+   "period": "2017-04"
+  },
+  {
+   "count_pct": 2.57,
+   "disrupted": false,
+   "per_day_pct": 2.57,
+   "period": "2017-05"
+  },
+  {
+   "count_pct": 2.29,
+   "disrupted": false,
+   "per_day_pct": 2.29,
+   "period": "2017-06"
+  },
+  {
+   "count_pct": 1.84,
+   "disrupted": false,
+   "per_day_pct": 1.84,
+   "period": "2017-07"
+  },
+  {
+   "count_pct": 3.3,
+   "disrupted": false,
+   "per_day_pct": 3.3,
+   "period": "2017-08"
+  },
+  {
+   "count_pct": 2.31,
+   "disrupted": false,
+   "per_day_pct": 2.31,
+   "period": "2017-09"
+  },
+  {
+   "count_pct": 4.1,
+   "disrupted": false,
+   "per_day_pct": 4.1,
+   "period": "2017-10"
+  },
+  {
+   "count_pct": 4.84,
+   "disrupted": false,
+   "per_day_pct": 4.84,
+   "period": "2017-11"
+  },
+  {
+   "count_pct": 4.6,
+   "disrupted": false,
+   "per_day_pct": 4.6,
+   "period": "2017-12"
+  },
+  {
+   "count_pct": 6.86,
+   "disrupted": false,
+   "per_day_pct": 6.86,
+   "period": "2018-01"
+  },
+  {
+   "count_pct": 6.52,
+   "disrupted": false,
+   "per_day_pct": 6.52,
+   "period": "2018-02"
+  },
+  {
+   "count_pct": 3.19,
+   "disrupted": false,
+   "per_day_pct": 3.19,
+   "period": "2018-03"
+  },
+  {
+   "count_pct": 6.8,
+   "disrupted": false,
+   "per_day_pct": 6.8,
+   "period": "2018-04"
+  },
+  {
+   "count_pct": 5.46,
+   "disrupted": false,
+   "per_day_pct": 5.46,
+   "period": "2018-05"
+  },
+  {
+   "count_pct": 4.49,
+   "disrupted": false,
+   "per_day_pct": 4.49,
+   "period": "2018-06"
+  },
+  {
+   "count_pct": 6.14,
+   "disrupted": false,
+   "per_day_pct": 6.14,
+   "period": "2018-07"
+  },
+  {
+   "count_pct": 6.42,
+   "disrupted": false,
+   "per_day_pct": 6.42,
+   "period": "2018-08"
+  },
+  {
+   "count_pct": 4.83,
+   "disrupted": false,
+   "per_day_pct": 4.83,
+   "period": "2018-09"
+  },
+  {
+   "count_pct": 6.39,
+   "disrupted": false,
+   "per_day_pct": 6.39,
+   "period": "2018-10"
+  },
+  {
+   "count_pct": 6.3,
+   "disrupted": false,
+   "per_day_pct": 6.3,
+   "period": "2018-11"
+  },
+  {
+   "count_pct": 4.63,
+   "disrupted": false,
+   "per_day_pct": 4.63,
+   "period": "2018-12"
+  },
+  {
+   "count_pct": 7.22,
+   "disrupted": false,
+   "per_day_pct": 7.22,
+   "period": "2019-01"
+  },
+  {
+   "count_pct": 6.05,
+   "disrupted": false,
+   "per_day_pct": 6.05,
+   "period": "2019-02"
+  },
+  {
+   "count_pct": 5.59,
+   "disrupted": false,
+   "per_day_pct": 5.59,
+   "period": "2019-03"
+  },
+  {
+   "count_pct": 6.32,
+   "disrupted": false,
+   "per_day_pct": 6.32,
+   "period": "2019-04"
+  },
+  {
+   "count_pct": 2.61,
+   "disrupted": false,
+   "per_day_pct": 2.61,
+   "period": "2019-05"
+  },
+  {
+   "count_pct": 3.03,
+   "disrupted": false,
+   "per_day_pct": 3.03,
+   "period": "2019-06"
+  },
+  {
+   "count_pct": 4.55,
+   "disrupted": false,
+   "per_day_pct": 4.55,
+   "period": "2019-07"
+  },
+  {
+   "count_pct": 2.31,
+   "disrupted": false,
+   "per_day_pct": 2.31,
+   "period": "2019-08"
+  },
+  {
+   "count_pct": 3.84,
+   "disrupted": false,
+   "per_day_pct": 3.84,
+   "period": "2019-09"
+  },
+  {
+   "count_pct": 3.13,
+   "disrupted": false,
+   "per_day_pct": 3.13,
+   "period": "2019-10"
+  },
+  {
+   "count_pct": 2.6,
+   "disrupted": false,
+   "per_day_pct": 2.6,
+   "period": "2019-11"
+  },
+  {
+   "count_pct": 2.92,
+   "disrupted": false,
+   "per_day_pct": 2.92,
+   "period": "2019-12"
+  },
+  {
+   "count_pct": -0.88,
+   "disrupted": false,
+   "per_day_pct": -0.88,
+   "period": "2020-01"
+  },
+  {
+   "count_pct": 1.01,
+   "disrupted": false,
+   "per_day_pct": -2.48,
+   "period": "2020-02"
+  },
+  {
+   "count_pct": -22.95,
+   "disrupted": true,
+   "per_day_pct": -22.95,
+   "period": "2020-03"
+  },
+  {
+   "count_pct": -38.98,
+   "disrupted": true,
+   "per_day_pct": -38.98,
+   "period": "2020-04"
+  },
+  {
+   "count_pct": -27.22,
+   "disrupted": true,
+   "per_day_pct": -27.22,
+   "period": "2020-05"
+  },
+  {
+   "count_pct": -17.25,
+   "disrupted": true,
+   "per_day_pct": -17.25,
+   "period": "2020-06"
+  },
+  {
+   "count_pct": -14.59,
+   "disrupted": true,
+   "per_day_pct": -14.59,
+   "period": "2020-07"
+  },
+  {
+   "count_pct": -10.39,
+   "disrupted": true,
+   "per_day_pct": -10.39,
+   "period": "2020-08"
+  },
+  {
+   "count_pct": -9.44,
+   "disrupted": true,
+   "per_day_pct": -9.44,
+   "period": "2020-09"
+  },
+  {
+   "count_pct": -14.43,
+   "disrupted": true,
+   "per_day_pct": -14.43,
+   "period": "2020-10"
+  },
+  {
+   "count_pct": -18.88,
+   "disrupted": true,
+   "per_day_pct": -18.88,
+   "period": "2020-11"
+  },
+  {
+   "count_pct": -17.93,
+   "disrupted": true,
+   "per_day_pct": -17.93,
+   "period": "2020-12"
+  },
+  {
+   "count_pct": -20.29,
+   "disrupted": true,
+   "per_day_pct": -20.29,
+   "period": "2021-01"
+  },
+  {
+   "count_pct": -17.3,
+   "disrupted": true,
+   "per_day_pct": -14.35,
+   "period": "2021-02"
+  },
+  {
+   "count_pct": 17.75,
+   "disrupted": true,
+   "per_day_pct": 17.75,
+   "period": "2021-03"
+  },
+  {
+   "count_pct": 56.24,
+   "disrupted": true,
+   "per_day_pct": 56.24,
+   "period": "2021-04"
+  },
+  {
+   "count_pct": 36.54,
+   "disrupted": true,
+   "per_day_pct": 36.54,
+   "period": "2021-05"
+  },
+  {
+   "count_pct": 22.35,
+   "disrupted": true,
+   "per_day_pct": 22.35,
+   "period": "2021-06"
+  },
+  {
+   "count_pct": 12.57,
+   "disrupted": true,
+   "per_day_pct": 12.57,
+   "period": "2021-07"
+  },
+  {
+   "count_pct": 6.25,
+   "disrupted": true,
+   "per_day_pct": 6.25,
+   "period": "2021-08"
+  },
+  {
+   "count_pct": 5.67,
+   "disrupted": true,
+   "per_day_pct": 5.67,
+   "period": "2021-09"
+  },
+  {
+   "count_pct": 7.33,
+   "disrupted": true,
+   "per_day_pct": 7.33,
+   "period": "2021-10"
+  },
+  {
+   "count_pct": 11.53,
+   "disrupted": true,
+   "per_day_pct": 11.53,
+   "period": "2021-11"
+  },
+  {
+   "count_pct": 8.43,
+   "disrupted": true,
+   "per_day_pct": 8.43,
+   "period": "2021-12"
+  },
+  {
+   "count_pct": 8.83,
+   "disrupted": true,
+   "per_day_pct": 8.83,
+   "period": "2022-01"
+  },
+  {
+   "count_pct": 8.88,
+   "disrupted": true,
+   "per_day_pct": 8.88,
+   "period": "2022-02"
+  },
+  {
+   "count_pct": 2.05,
+   "disrupted": true,
+   "per_day_pct": 2.05,
+   "period": "2022-03"
+  },
+  {
+   "count_pct": -5.97,
+   "disrupted": false,
+   "per_day_pct": -5.97,
+   "period": "2022-04"
+  },
+  {
+   "count_pct": -4.83,
+   "disrupted": false,
+   "per_day_pct": -4.83,
+   "period": "2022-05"
+  },
+  {
+   "count_pct": -6.04,
+   "disrupted": false,
+   "per_day_pct": -6.04,
+   "period": "2022-06"
+  },
+  {
+   "count_pct": -6.69,
+   "disrupted": false,
+   "per_day_pct": -6.69,
+   "period": "2022-07"
+  },
+  {
+   "count_pct": -4.34,
+   "disrupted": false,
+   "per_day_pct": -4.34,
+   "period": "2022-08"
+  },
+  {
+   "count_pct": -3.87,
+   "disrupted": false,
+   "per_day_pct": -3.87,
+   "period": "2022-09"
+  },
+  {
+   "count_pct": -2.0,
+   "disrupted": false,
+   "per_day_pct": -2.0,
+   "period": "2022-10"
+  },
+  {
+   "count_pct": 1.83,
+   "disrupted": false,
+   "per_day_pct": 1.83,
+   "period": "2022-11"
+  },
+  {
+   "count_pct": 3.68,
+   "disrupted": false,
+   "per_day_pct": 3.68,
+   "period": "2022-12"
+  },
+  {
+   "count_pct": 4.91,
+   "disrupted": false,
+   "per_day_pct": 4.91,
+   "period": "2023-01"
+  },
+  {
+   "count_pct": 2.81,
+   "disrupted": false,
+   "per_day_pct": 2.81,
+   "period": "2023-02"
+  },
+  {
+   "count_pct": 3.47,
+   "disrupted": false,
+   "per_day_pct": 3.47,
+   "period": "2023-03"
+  },
+  {
+   "count_pct": 2.23,
+   "disrupted": false,
+   "per_day_pct": 2.23,
+   "period": "2023-04"
+  },
+  {
+   "count_pct": 2.17,
+   "disrupted": false,
+   "per_day_pct": 2.17,
+   "period": "2023-05"
+  },
+  {
+   "count_pct": 3.91,
+   "disrupted": false,
+   "per_day_pct": 3.91,
+   "period": "2023-06"
+  },
+  {
+   "count_pct": 7.56,
+   "disrupted": false,
+   "per_day_pct": 7.56,
+   "period": "2023-07"
+  },
+  {
+   "count_pct": 8.69,
+   "disrupted": false,
+   "per_day_pct": 8.69,
+   "period": "2023-08"
+  },
+  {
+   "count_pct": 6.92,
+   "disrupted": false,
+   "per_day_pct": 6.92,
+   "period": "2023-09"
+  },
+  {
+   "count_pct": 7.9,
+   "disrupted": false,
+   "per_day_pct": 7.9,
+   "period": "2023-10"
+  },
+  {
+   "count_pct": 5.65,
+   "disrupted": false,
+   "per_day_pct": 5.65,
+   "period": "2023-11"
+  },
+  {
+   "count_pct": 5.55,
+   "disrupted": false,
+   "per_day_pct": 5.55,
+   "period": "2023-12"
+  },
+  {
+   "count_pct": 9.33,
+   "disrupted": false,
+   "per_day_pct": 9.33,
+   "period": "2024-01"
+  },
+  {
+   "count_pct": 11.52,
+   "disrupted": false,
+   "per_day_pct": 7.68,
+   "period": "2024-02"
+  },
+  {
+   "count_pct": 6.65,
+   "disrupted": false,
+   "per_day_pct": 6.65,
+   "period": "2024-03"
+  },
+  {
+   "count_pct": 10.94,
+   "disrupted": false,
+   "per_day_pct": 10.94,
+   "period": "2024-04"
+  },
+  {
+   "count_pct": 6.76,
+   "disrupted": false,
+   "per_day_pct": 6.76,
+   "period": "2024-05"
+  },
+  {
+   "count_pct": 2.71,
+   "disrupted": false,
+   "per_day_pct": 2.71,
+   "period": "2024-06"
+  },
+  {
+   "count_pct": 3.33,
+   "disrupted": false,
+   "per_day_pct": 3.33,
+   "period": "2024-07"
+  },
+  {
+   "count_pct": 0.33,
+   "disrupted": false,
+   "per_day_pct": 0.33,
+   "period": "2024-08"
+  },
+  {
+   "count_pct": 1.84,
+   "disrupted": false,
+   "per_day_pct": 1.84,
+   "period": "2024-09"
+  },
+  {
+   "count_pct": 3.76,
+   "disrupted": false,
+   "per_day_pct": 3.76,
+   "period": "2024-10"
+  },
+  {
+   "count_pct": 1.38,
+   "disrupted": false,
+   "per_day_pct": 1.38,
+   "period": "2024-11"
+  },
+  {
+   "count_pct": 1.18,
+   "disrupted": false,
+   "per_day_pct": 1.18,
+   "period": "2024-12"
+  },
+  {
+   "count_pct": -1.34,
+   "disrupted": false,
+   "per_day_pct": -1.34,
+   "period": "2025-01"
+  },
+  {
+   "count_pct": -5.93,
+   "disrupted": false,
+   "per_day_pct": -2.57,
+   "period": "2025-02"
+  },
+  {
+   "count_pct": -2.88,
+   "disrupted": false,
+   "per_day_pct": -2.88,
+   "period": "2025-03"
+  },
+  {
+   "count_pct": -2.92,
+   "disrupted": false,
+   "per_day_pct": -2.92,
+   "period": "2025-04"
+  },
+  {
+   "count_pct": -3.46,
+   "disrupted": false,
+   "per_day_pct": -3.46,
+   "period": "2025-05"
+  },
+  {
+   "count_pct": -0.18,
+   "disrupted": false,
+   "per_day_pct": -0.18,
+   "period": "2025-06"
+  },
+  {
+   "count_pct": 1.25,
+   "disrupted": false,
+   "per_day_pct": 1.25,
+   "period": "2025-07"
+  },
+  {
+   "count_pct": 0.15,
+   "disrupted": false,
+   "per_day_pct": 0.15,
+   "period": "2025-08"
+  },
+  {
+   "count_pct": 0.9,
+   "disrupted": false,
+   "per_day_pct": 0.9,
+   "period": "2025-09"
+  },
+  {
+   "count_pct": -2.46,
+   "disrupted": false,
+   "per_day_pct": -2.46,
+   "period": "2025-10"
+  },
+  {
+   "count_pct": -3.7,
+   "disrupted": false,
+   "per_day_pct": -3.7,
+   "period": "2025-11"
+  },
+  {
+   "count_pct": -1.88,
+   "disrupted": false,
+   "per_day_pct": -1.88,
+   "period": "2025-12"
+  },
+  {
+   "count_pct": -0.48,
+   "disrupted": false,
+   "per_day_pct": -0.48,
+   "period": "2026-01"
+  },
+  {
+   "count_pct": -0.62,
+   "disrupted": false,
+   "per_day_pct": -0.62,
+   "period": "2026-02"
+  },
+  {
+   "count_pct": 0.5,
+   "disrupted": false,
+   "per_day_pct": 0.5,
+   "period": "2026-03"
+  },
+  {
+   "count_pct": -0.49,
+   "disrupted": false,
+   "per_day_pct": -0.49,
+   "period": "2026-04"
+  },
+  {
+   "count_pct": -2.17,
+   "disrupted": false,
+   "per_day_pct": -2.17,
+   "period": "2026-05"
+  },
+  {
+   "count_pct": -0.22,
+   "disrupted": false,
+   "per_day_pct": -0.22,
+   "period": "2026-06"
+  },
+  {
+   "count_pct": -2.23,
+   "disrupted": false,
+   "per_day_pct": -2.23,
+   "period": "2026-07"
+  },
+  {
+   "count_pct": -1.69,
+   "disrupted": false,
+   "per_day_pct": -1.69,
+   "period": "2026-08"
+  },
+  {
+   "count_pct": 0.11,
+   "disrupted": false,
+   "per_day_pct": 0.11,
+   "period": "2026-09"
+  },
+  {
+   "count_pct": 0.5,
+   "disrupted": false,
+   "per_day_pct": 0.5,
+   "period": "2026-10"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+# Checks every push and pull request, and deploys from the same run.
+#
+# Deployment is part of this workflow on purpose: it can only start after every check of the same commit has passed, and
+# what it deploys is the very site artifact the browser tests ran against. It never starts on a push or a pull request:
+# a maintainer runs the workflow by hand on main and ticks "deploy". The rules are tested in
+# pipeline/tests/test_workflows.py.
+#
+# The publishers' raw files are not in the repository, so these jobs cannot rebuild the data from them. They check the
+# committed data bundles against their manifests (checksums and schema) and skip the raw-file comparisons.
+name: checks and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Deploy to GitHub Pages after every check has passed
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  frontend:
+    name: Front end (lint, types, unit tests, data bundle checks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run lint
+        working-directory: frontend
+      - run: npm run typecheck
+        working-directory: frontend
+      - run: npm test
+        working-directory: frontend
+
+  pipeline:
+    name: Research pipeline (documentation links, ruff, mypy, tests without raw files)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      # pip itself before 26.2 mishandles doubly encoded package addresses (CVE-2026-13346)
+      - run: python -m pip install --upgrade "pip>=26.2"
+      - run: python -m pip install -r pipeline/requirements.lock
+      - run: python -m pip install --no-deps -e pipeline
+      - run: python tools/release/check_docs.py .
+      - run: python -m ruff check .
+        working-directory: pipeline
+      - run: python -m mypy
+        working-directory: pipeline
+      # tests that compare with the publishers' raw files are skipped here: the files are not in the repository
+      - run: python -m pytest -q
+        working-directory: pipeline
+
+  site:
+    name: Build the Pages site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run build
+        working-directory: frontend
+        env:
+          WARDLINE_BASE: /wardline-nhs/
+          WARDLINE_ROUTER: hash
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: frontend/dist
+          if-no-files-found: error
+          retention-days: 7
+
+  browser:
+    name: Browser tests (Edge), including the built Pages site
+    needs: [site]
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+        working-directory: frontend
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: frontend/dist-pages
+      - run: npm run test:e2e
+        working-directory: frontend
+        env:
+          WARDLINE_PAGES_DIST: dist-pages
+      - run: node tools/release/pages-smoke.mjs frontend/dist-pages /wardline-nhs/ frontend
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: browser-traces
+          path: frontend/test-results
+          retention-days: 7
+
+  package:
+    name: Package the tested site for Pages
+    needs: [frontend, pipeline, site, browser]
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: _site
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: [package]
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

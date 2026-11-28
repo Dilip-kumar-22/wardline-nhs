@@ -1,0 +1,394 @@
+{
+ "categories": {
+  "admission_method": {
+   "elective": "Planned admission (NHS label 'Elective'). Code-level membership not retrieved (Q2).",
+   "emergency": "Unplanned admission (NHS label 'Emergency'). Code-level membership not retrieved (Q2).",
+   "other": "NHS label 'Other', published in ST3 and ST4. In ST3 it equals FAE minus Elective minus Emergency exactly, so it behaves as the remainder. Code-level membership not retrieved (Q2).",
+   "other_residual": "DERIVED by Wardline for years where ST1 publishes only Elective and Emergency: FAE - Elective - Emergency. Not a published category."
+  },
+  "imd_decile": {
+   "1": "Most deprived 10% of areas",
+   "10": "Least deprived 10% of areas"
+  },
+  "patient_class": {
+   "day_case": "Day-case episodes",
+   "ordinary": "Ordinary (inpatient) episodes"
+  },
+  "sex": {
+   "female": "Published column",
+   "male": "Published column",
+   "total": "Male + Female only. The publication's headline total is larger than this; the source does not say why."
+  }
+ },
+ "caveats": [
+  "Episodes and admissions are not unique patients; aggregate patterns do not identify individual risk.",
+  "Counts are affected by coding and service changes. Observational: no causal inference.",
+  "England only (NHS hospitals and NHS-funded independent-sector activity)."
+ ],
+ "fiscal_year": "2025-26",
+ "measures": {
+  "CC_AVG_LOS": {
+   "gloss": "Average length of stay in days, as published by NHS England for critical-care records.",
+   "name": "Average critical-care length of stay",
+   "not": []
+  },
+  "CC_RECORDS": {
+   "gloss": "Records the source categorises as critical care. A separate measure from admissions and episodes.",
+   "name": "Adult critical care records",
+   "not": [
+    "admissions",
+    "unique patients"
+   ]
+  },
+  "FAE": {
+   "gloss": "A count of hospital admissions. It is not a count of unique patients: one person admitted twice is two admissions.",
+   "name": "Finished admission episode",
+   "not": [
+    "unique patients"
+   ]
+  },
+  "FCE": {
+   "gloss": "A count of periods of care under one consultant. A single admission may involve more than one consultant, so FCEs exceed FAEs. It is not a count of unique patients.",
+   "name": "Finished consultant episode",
+   "not": [
+    "unique patients",
+    "admissions"
+   ]
+  },
+  "ONS_POPULATION": {
+   "gloss": "The Office for National Statistics population NHS England uses as the denominator of the published rates. It is not an activity measure.",
+   "name": "ONS population",
+   "not": [
+    "activity"
+   ]
+  }
+ },
+ "schema_version": "1.0",
+ "source_id": "NHS-ANNUAL-2526-SUMMARY-TABS",
+ "tables": [
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "FCEs",
+       "measure": "FCE",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "FAEs",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "D",
+       "header": "Elective",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "E",
+       "header": "Emergency",
+       "measure": "FAE",
+       "unit": "count"
+      }
+     ],
+     "name": "annual-headlines",
+     "rows": "13-22"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of Finished Consultant Episodes, Finished Admission Episodes, and Finished Admission Episodes by admission method.",
+   "id": "ST1",
+   "sheet": "Summary table 1",
+   "title": "Summary table 1: FCEs, FAEs, Admission method, 2016-17 to 2025-26"
+  },
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "Male",
+       "measure": "FCE",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "Female",
+       "measure": "FCE",
+       "unit": "count"
+      },
+      {
+       "col": "D",
+       "header": "Total",
+       "measure": "FCE",
+       "unit": "count"
+      }
+     ],
+     "name": "fce-age-by-sex",
+     "rows": "12-31+32"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of Finished Consultant Episodes (FCEs) by five year age bands and sex.",
+   "id": "ST2",
+   "sheet": "Summary table 2",
+   "title": "Summary table 2: Count of FCEs, by age and sex, 2025-26"
+  },
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "FAEs",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "Elective",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "D",
+       "header": "Emergency",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "E",
+       "header": "Other",
+       "measure": "FAE",
+       "unit": "count"
+      }
+     ],
+     "name": "fae-by-month-and-method",
+     "rows": "13-24+25"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of Finished Admission Episodes (FAEs) by month and admission method.",
+   "id": "ST3",
+   "sheet": "Summary table 3",
+   "title": "Summary table 3: FAEs by Month and Admission Method, 2025-26"
+  },
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "FAEs",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "ONS Population",
+       "measure": "ONS_POPULATION",
+       "unit": "population"
+      },
+      {
+       "col": "D",
+       "header": "Admissions per 100k popn",
+       "measure": "FAE",
+       "unit": "per_100k"
+      }
+     ],
+     "name": "fae-by-ethnicity",
+     "rows": "12-17"
+    },
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "FAEs",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "ONS population",
+       "measure": "ONS_POPULATION",
+       "unit": "population"
+      },
+      {
+       "col": "D",
+       "header": "Admissions per 100k popn",
+       "measure": "FAE",
+       "unit": "per_100k"
+      },
+      {
+       "col": "E",
+       "header": "Emergency",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "F",
+       "header": "Elective",
+       "measure": "FAE",
+       "unit": "count"
+      },
+      {
+       "col": "G",
+       "header": "Other",
+       "measure": "FAE",
+       "unit": "count"
+      }
+     ],
+     "name": "fae-by-imd-decile",
+     "rows": "22-31"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of Finished Admission Episodes (FAEs) by Ethnicity and Index of Multiple Deprivation (IMD) Decile. The table also includes rate per 100,000 population (source of population data). For IMD Decile, the data for admission method are also included.",
+   "id": "ST4",
+   "sheet": "Summary table 4",
+   "title": "Summary table 4: Admissions by Ethnicity, Admissions by IMD Decile and rate per 100,000 population, 2025-26"
+  },
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "Ordinary episodes",
+       "measure": "FCE",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "Day Cases",
+       "measure": "FCE",
+       "unit": "count"
+      },
+      {
+       "col": "D",
+       "header": "Ordinary episodes",
+       "measure": "FCE",
+       "unit": "proportion"
+      },
+      {
+       "col": "E",
+       "header": "Day Cases",
+       "measure": "FCE",
+       "unit": "proportion"
+      }
+     ],
+     "name": "fce-by-patient-class",
+     "rows": "13-22"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of Finished Consultant Episodes (FCEs) by patient classification.",
+   "id": "ST5",
+   "sheet": "Summary table 5",
+   "title": "Summary table 5: Count of FCEs by patient classification, 2016-17 to 2025-26"
+  },
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "Number of critical care records",
+       "measure": "CC_RECORDS",
+       "unit": "count"
+      }
+     ],
+     "name": "critical-care-annual",
+     "rows": "12-21"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of records categorised as critical care.",
+   "id": "ST6",
+   "sheet": "Summary table 6",
+   "title": "Summary table 6: Count of critical care records, 2016-17 to 2025-26"
+  },
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "Male",
+       "measure": "CC_RECORDS",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "Female",
+       "measure": "CC_RECORDS",
+       "unit": "count"
+      },
+      {
+       "col": "D",
+       "header": "Total",
+       "measure": "CC_RECORDS",
+       "unit": "count"
+      }
+     ],
+     "name": "critical-care-age-by-sex",
+     "rows": "12-31+32"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of critical care records by age and sex.",
+   "id": "ST7",
+   "sheet": "Summary table 7",
+   "title": "Summary table 7: Count of critical care records by age and sex, 2025-26"
+  },
+  {
+   "blocks": [
+    {
+     "columns": [
+      {
+       "col": "B",
+       "header": "Critical Care records",
+       "measure": "CC_RECORDS",
+       "unit": "count"
+      },
+      {
+       "col": "C",
+       "header": "Average length of stay",
+       "measure": "CC_AVG_LOS",
+       "unit": "days"
+      }
+     ],
+     "name": "critical-care-start-day",
+     "rows": "13-19+20"
+    },
+    {
+     "columns": [
+      {
+       "col": "D",
+       "header": "Critical Care records",
+       "measure": "CC_RECORDS",
+       "unit": "count"
+      },
+      {
+       "col": "E",
+       "header": "Average length of stay",
+       "measure": "CC_AVG_LOS",
+       "unit": "days"
+      }
+     ],
+     "name": "critical-care-discharge-day",
+     "rows": "13-19+20"
+    }
+   ],
+   "coverage_note": "Activity in English NHS Hospitals and English NHS commissioned activity in the independent sector.",
+   "description": "Count of critical care records and average length of stay, by day of the week.",
+   "id": "ST8",
+   "sheet": "Summary table 8",
+   "title": "Summary table 8: Count of critical care records and the average length of stay, by start day and discharge day, 2025-26"
+  }
+ ]
+}

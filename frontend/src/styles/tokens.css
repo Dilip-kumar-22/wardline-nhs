@@ -1,0 +1,236 @@
+/*
+  Design tokens. Semantic names only; components never use raw hex.
+
+  AMENDMENT 02 (Mission 02): the primary theme is now EDITORIAL INDUSTRIAL and is the default for new users.
+  Its four identity colours are exact and locked by tests/unit/contrast.test.ts:
+      Charcoal #1E2622 · Cream #EFEBE0 · Orange #F2662B · Muted grey #4F5A53
+  Identity colours are not permission to use every pairing. The contrast audit found, for these exact values:
+      orange on cream 2.63:1 (fails even 3:1)  ->  orange is NEVER text or a thin mark on cream. It is a FILL
+          (with charcoal labels, 4.95:1), a marker/mark on charcoal (4.95:1), or an accent beside words.
+      grey on charcoal 2.15:1                  ->  decorative only.
+  Derived accessible variants (each justified by a tested pair):
+      --accent-ink   #B03608  orange-family TEXT on cream/surface/accent-surface (5.22 / 5.65 / 4.74)
+      --hi           #D14D14  orange-family GRAPHIC MARK on light surfaces (>= 3:1)
+      --caution(-ink)         the fixture/imported/provisional warning, distinct from the grey secondary
+      --border-strong         control outlines (WCAG 1.4.11 >= 3:1); --border is decorative
+      --focus                 explicit focus-ring colour (charcoal in Editorial: orange on cream is 2.63:1)
+  Chart tokens (--s1 --s2 --hi --panel* --hi-dark) let every chart work in all four themes.
+  Botanical Sage, Midnight Lab and Clinical Blue keep their docs/TESTING.md colours verbatim.
+*/
+
+:root,
+[data-theme='editorial'] {
+  color-scheme: light;
+  --canvas: #efebe0;
+  --surface: #f7f4eb;
+  --ink: #1e2622;
+  --ink-muted: #4f5a53;
+  --border: #d3cebf;
+  --border-strong: #6e766c;
+  --rule: #1e2622;
+  --accent: #f2662b;
+  --on-accent: #1e2622;
+  --accent-surface: #f6dccb;
+  --accent-ink: #b03608;
+  --secondary: #4f5a53;
+  --secondary-ink: #4f5a53;
+  --caution: #d14d14;
+  --caution-ink: #b03608;
+  --nav: #1e2622;
+  --nav-ink: #efebe0;
+  --nav-ink-muted: #b3b7ab;
+  --nav-accent: #f2662b;
+  --chart-track: #ddd8c9;
+  --danger-ink: #9b2c2c;
+  --focus: #1e2622;
+  --nav-focus: #efebe0;
+  --s1: #1e2622;
+  --s2: #4f5a53;
+  --hi: #d14d14;
+  --panel: #1e2622;
+  --panel-ink: #efebe0;
+  --panel-muted: #b3b7ab;
+  --panel-bar: #c9c6b6;
+  --panel-grid: #4f5a53;
+  --hi-dark: #f2662b;
+}
+
+[data-theme='sage'] {
+  color-scheme: light;
+  --canvas: #f4f3ec;
+  --surface: #fffefa;
+  --ink: #203c35;
+  --ink-muted: #52665b;
+  --border: #dedfd5;
+  --border-strong: #76867c;
+  --rule: #203c35;
+  --accent: #176c55;
+  --on-accent: #ffffff;
+  --accent-surface: #e0eade;
+  --accent-ink: #176c55;
+  --secondary: #a26028;
+  --secondary-ink: #94571f;
+  --caution: #a26028;
+  --caution-ink: #94571f;
+  --nav: #173c34;
+  --nav-ink: #e4eee8;
+  --nav-ink-muted: #b7ccbf;
+  --nav-accent: #d2e2b9;
+  --chart-track: #e9e9e1;
+  --danger-ink: #9b3733;
+  --focus: #176c55;
+  --nav-focus: #e4eee8;
+  --s1: #176c55;
+  --s2: #52665b;
+  --hi: #a26028;
+  --panel: #173c34;
+  --panel-ink: #e4eee8;
+  --panel-muted: #b7ccbf;
+  --panel-bar: #7fa591;
+  --panel-grid: #3a5f55;
+  --hi-dark: #e8b369;
+}
+
+[data-theme='night'] {
+  color-scheme: dark;
+  --canvas: #141d1d;
+  --surface: #1c2928;
+  --ink: #e2e9df;
+  --ink-muted: #a0b2a8;
+  --border: #354441;
+  --border-strong: #7c9186;
+  --rule: #e2e9df;
+  --accent: #9bd0ab;
+  --on-accent: #14251c;
+  --accent-surface: #2d4540;
+  --accent-ink: #9bd0ab;
+  --secondary: #e6ac6c;
+  --secondary-ink: #e6ac6c;
+  --caution: #e6ac6c;
+  --caution-ink: #e6ac6c;
+  --nav: #101817;
+  --nav-ink: #e3ece7;
+  --nav-ink-muted: #a6bdb2;
+  --nav-accent: #9bd0ab;
+  --chart-track: #354441;
+  --danger-ink: #f4a6a0;
+  --focus: #9bd0ab;
+  --nav-focus: #e3ece7;
+  --s1: #9bd0ab;
+  --s2: #a0b2a8;
+  --hi: #e6ac6c;
+  --panel: #101817;
+  --panel-ink: #e3ece7;
+  --panel-muted: #a6bdb2;
+  --panel-bar: #6f9484;
+  --panel-grid: #2d4540;
+  --hi-dark: #e6ac6c;
+}
+
+[data-theme='blue'] {
+  color-scheme: light;
+  --canvas: #eef2f5;
+  --surface: #ffffff;
+  --ink: #233e54;
+  --ink-muted: #506b7f;
+  --border: #d5dfe6;
+  --border-strong: #688397;
+  --rule: #233e54;
+  --accent: #276b94;
+  --on-accent: #ffffff;
+  --accent-surface: #e2edf5;
+  --accent-ink: #276b94;
+  --secondary: #945d2c;
+  --secondary-ink: #945d2c;
+  --caution: #945d2c;
+  --caution-ink: #945d2c;
+  --nav: #1b374d;
+  --nav-ink: #e6eff7;
+  --nav-ink-muted: #b6ccdf;
+  --nav-accent: #a9cde6;
+  --chart-track: #e5eaf0;
+  --danger-ink: #9b3733;
+  --focus: #276b94;
+  --nav-focus: #e6eff7;
+  --s1: #276b94;
+  --s2: #506b7f;
+  --hi: #945d2c;
+  --panel: #1b374d;
+  --panel-ink: #e6eff7;
+  --panel-muted: #b6ccdf;
+  --panel-bar: #7fa2bf;
+  --panel-grid: #2e5470;
+  --hi-dark: #ebb879;
+}
+
+/* Theme-independent tokens ------------------------------------------------ */
+:root {
+  /* typography (Amendment 02): Anton for display headlines and large numerals, Archivo for everything else.
+     Both are OFL-1.1, self-hosted via @fontsource, latin subset only is fetched for English (about 53 KB). */
+  --font-display: 'Anton', Impact, 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
+  --font-ui: 'Archivo Variable', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace;
+  --fs-label: 0.75rem; /* 12px: smallest permitted essential label */
+  --fs-small: 0.8125rem; /* 13px */
+  --fs-body: 0.9375rem; /* 15px */
+  --fs-lede: 1.0625rem; /* 17px */
+  --fs-h2: 1.375rem; /* 22px */
+  --fs-hero: 2.75rem; /* 44px mobile */
+  --fs-numeral: 2.5rem; /* 40px stat numerals, mobile */
+  --lh-body: 1.55;
+  --lh-hero: 0.98;
+
+  /* spacing: 4/8/12/16/24/32/48/64 */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* shape: sharp to subtly softened (Amendment 02) */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --shadow-float: 0 8px 24px rgb(0 0 0 / 0.18); /* floating overlays only */
+
+  /* layout */
+  --rail-width: 15rem; /* 240px */
+  --page-max: 90rem; /* 1440px */
+  --gutter: 1.5rem; /* 24px */
+  --page-pad: 1rem;
+  --target-min: 2.75rem; /* 44px */
+
+  /* motion vocabulary (see docs/TESTING.md Amendment 02): transform/opacity/colour only.
+     fast = feedback, base = state change, slow = reveal of new content, chart = a chart telling its story once */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-instant: 100ms;
+  --dur-fast: 150ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+  --dur-chart: 600ms;
+}
+
+@media (min-width: 641px) {
+  :root {
+    --fs-hero: 4rem; /* 64px tablet */
+    --fs-numeral: 3rem;
+    --page-pad: 1.5rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  :root {
+    --fs-hero: 5rem; /* 80px desktop */
+    --fs-numeral: 3.5rem; /* 56px */
+    --page-pad: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --fs-hero: 5.5rem; /* 88px */
+  }
+}

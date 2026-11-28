@@ -1,0 +1,323 @@
+{
+ "assertions": [
+  {
+   "description": "observation ids are unique (no duplicate keys)",
+   "detail": "378 observations, 378 unique",
+   "id": "S01",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "a value is present if and only if the status is observed (null is never zero)",
+   "detail": "offenders: none",
+   "id": "S02",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "no negative values",
+   "detail": "offenders: none",
+   "id": "S03",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "every measure is a known, distinct measure",
+   "detail": "['CC_AVG_LOS', 'CC_RECORDS', 'FAE', 'FCE', 'ONS_POPULATION']",
+   "id": "S04",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "monthly coverage is exactly the 12 contiguous months of the fiscal year (no gaps)",
+   "detail": "['2025-04']..['2026-03'] (12)",
+   "id": "S05",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST1 fiscal years are contiguous",
+   "detail": "2016-17..2025-26 (10)",
+   "id": "S06-ST1",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST5 fiscal years are contiguous",
+   "detail": "2016-17..2025-26 (10)",
+   "id": "S06-ST5",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST6 fiscal years are contiguous",
+   "detail": "2016-17..2025-26 (10)",
+   "id": "S06-ST6",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST3: the 12 monthly total values sum to the published Total row",
+   "detail": "sum 18466126; published 18466126",
+   "id": "R01-total",
+   "inputs": [
+    "ST3|FAE|count|total|fiscal_year:2025-26"
+   ],
+   "status": "pass"
+  },
+  {
+   "description": "ST3: the 12 monthly elective values sum to the published Total row",
+   "detail": "sum 10012719; published 10012719",
+   "id": "R01-elective",
+   "inputs": [
+    "ST3|FAE|count|admission_method|fiscal_year:2025-26|admission_method=elective"
+   ],
+   "status": "pass"
+  },
+  {
+   "description": "ST3: the 12 monthly emergency values sum to the published Total row",
+   "detail": "sum 6542854; published 6542854",
+   "id": "R01-emergency",
+   "inputs": [
+    "ST3|FAE|count|admission_method|fiscal_year:2025-26|admission_method=emergency"
+   ],
+   "status": "pass"
+  },
+  {
+   "description": "ST3: the 12 monthly other values sum to the published Total row",
+   "detail": "sum 1910553; published 1910553",
+   "id": "R01-other",
+   "inputs": [
+    "ST3|FAE|count|admission_method|fiscal_year:2025-26|admission_method=other"
+   ],
+   "status": "pass"
+  },
+  {
+   "description": "ST3: Elective + Emergency + Other equals FAEs in every month",
+   "detail": "mismatching months: none",
+   "id": "R02",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST3 published totals (FAE, Elective, Emergency) equal ST1's figures for the same year",
+   "detail": "ST1 FAE 18466126, Elective 10012719, Emergency 6542854",
+   "id": "R03",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST3 'Other' total equals FAE - Elective - Emergency (so 'Other' reconciles as the remainder)",
+   "detail": "asserted on published values",
+   "id": "R04",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "FCE age x sex: Male + Female equals Total in every age row",
+   "detail": "20 rows; offenders: none",
+   "id": "R05-ST2-row",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "FCE age x sex: the age rows sum to the published Total row (male)",
+   "detail": "sum 10185756; published 10185756",
+   "id": "R05-ST2-male",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "FCE age x sex: the age rows sum to the published Total row (female)",
+   "detail": "sum 12413116; published 12413116",
+   "id": "R05-ST2-female",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "FCE age x sex: the age rows sum to the published Total row (total)",
+   "detail": "sum 22598872; published 22598872",
+   "id": "R05-ST2-total",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "critical-care age x sex: Male + Female equals Total in every age row",
+   "detail": "20 rows; offenders: none",
+   "id": "R05-ST7-row",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "critical-care age x sex: the age rows sum to the published Total row (male)",
+   "detail": "sum 133735; published 133735",
+   "id": "R05-ST7-male",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "critical-care age x sex: the age rows sum to the published Total row (female)",
+   "detail": "sum 99411; published 99411",
+   "id": "R05-ST7-female",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "critical-care age x sex: the age rows sum to the published Total row (total)",
+   "detail": "sum 233146; published 233146",
+   "id": "R05-ST7-total",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST4: the ethnicity rows (including Unknown) sum to ST1's FAE",
+   "detail": "sum 18466126; ST1 18466126",
+   "id": "R06",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST4: Emergency + Elective + Other equals FAEs in every IMD decile",
+   "detail": "offending deciles: none",
+   "id": "R07",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST5: Ordinary + Day case equals ST1's FCE in every year",
+   "detail": "offending years: none",
+   "id": "R08",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST5: the published shares match the shares recomputed from counts (3-dp tolerance only for the year the source rounds)",
+   "detail": "offenders: none",
+   "id": "R09",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST8: the seven start-day counts sum to the published total and to ST6",
+   "detail": "sum 234806; ST6 234806",
+   "id": "R10-weekday_start",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST8: the seven discharge-day counts sum to the published total and to ST6",
+   "detail": "sum 234806; ST6 234806",
+   "id": "R10-weekday_discharge",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST4: each published admissions-per-100k rate equals FAEs / ONS population x 100,000",
+   "detail": "offenders: none",
+   "id": "R11",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "ST4: the source's '-' markers are not_applicable (null), never zero",
+   "detail": "2 not_applicable cells (Unknown ethnicity: population and rate)",
+   "id": "R12",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "daily rate x calendar days reproduces the monthly count exactly",
+   "detail": "48 daily rates",
+   "id": "D01",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "monthly ranks by count are a permutation of 1..12",
+   "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
+   "id": "D02-count",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "monthly ranks by per_day are a permutation of 1..12",
+   "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
+   "id": "D02-per_day",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "season groups partition the year: their counts sum to the fiscal-year FAE and every month is used once",
+   "detail": "5 groups",
+   "id": "D03",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "no ratio mixes measures (FAE, FCE and critical-care records are never combined)",
+   "detail": "offenders: none",
+   "id": "D04",
+   "inputs": [],
+   "status": "pass"
+  },
+  {
+   "description": "documented source gap: ST1: Elective + Emergency = FAE (FY 2025-26)",
+   "detail": "gap 1,910,553 FAE (documented 1,910,553); cause: explained by ST3 (asserted); code-level definition of 'Other' still unconfirmed (Q2)",
+   "id": "GAP-ST1-METHOD",
+   "inputs": [
+    "ST1|FAE|count|total|fiscal_year:2025-26",
+    "ST1|FAE|count|admission_method|fiscal_year:2025-26|admission_method=elective",
+    "ST1|FAE|count|admission_method|fiscal_year:2025-26|admission_method=emergency"
+   ],
+   "status": "documented_gap"
+  },
+  {
+   "description": "documented source gap: ST2 Total = ST1 FCE headline (FY 2025-26)",
+   "detail": "gap 28,198 FCE (documented 28,198); cause: not stated by the source",
+   "id": "GAP-ST2-SEX",
+   "inputs": [
+    "ST1|FCE|count|total|fiscal_year:2025-26",
+    "ST2|FCE|count|age_by_sex|fiscal_year:2025-26|age_band=total|sex=total"
+   ],
+   "status": "documented_gap"
+  },
+  {
+   "description": "documented source gap: Sum of the ten ST4 IMD deciles = FAE headline (FY 2025-26)",
+   "detail": "gap 577,969 FAE (documented 577,969); cause: unexplained",
+   "id": "GAP-ST4-IMD",
+   "inputs": [
+    "ST1|FAE|count|total|fiscal_year:2025-26",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=1",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=10",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=2",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=3",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=4",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=5",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=6",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=7",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=8",
+    "ST4|FAE|count|imd_decile|fiscal_year:2025-26|imd_decile=9"
+   ],
+   "status": "documented_gap"
+  },
+  {
+   "description": "documented source gap: ST7 Total = ST6 critical-care records (FY 2025-26)",
+   "detail": "gap 1,660 CC_RECORDS (documented 1,660); cause: not stated by the source",
+   "id": "GAP-ST7-SEX",
+   "inputs": [
+    "ST6|CC_RECORDS|count|total|fiscal_year:2025-26",
+    "ST7|CC_RECORDS|count|age_by_sex|fiscal_year:2025-26|age_band=total|sex=total"
+   ],
+   "status": "documented_gap"
+  }
+ ],
+ "fiscal_year": "2025-26",
+ "schema_version": "1.0",
+ "source_id": "NHS-ANNUAL-2526-SUMMARY-TABS",
+ "summary": {
+  "assertions": 40,
+  "documented_source_gaps": 4,
+  "hold": 36,
+  "unexpected_failures": []
+ }
+}

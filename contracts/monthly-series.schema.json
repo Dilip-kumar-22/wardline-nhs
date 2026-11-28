@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wardline proposed national monthly wide adapter",
+  "description": "Use only when categories are proven mutually exclusive and exhaustive; null denotes unavailable and is not zero. Cross-row validation and reconciliation are separate. Imported rows do not prove NHS provenance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "mode", "measure", "geography", "source_id", "rows"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "mode": {"enum": ["official_final", "official_provisional", "user_imported", "fixture"]},
+    "measure": {"enum": ["FAE", "FCE"]},
+    "geography": {"type": "string", "minLength": 1},
+    "source_id": {"type": "string", "minLength": 1},
+    "rows": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["month", "emergency", "elective", "other", "total", "value_status"],
+      "properties": {
+        "month": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"},
+        "emergency": {"$ref": "#/$defs/count"},
+        "elective": {"$ref": "#/$defs/count"},
+        "other": {"$ref": "#/$defs/count"},
+        "total": {"$ref": "#/$defs/count"},
+        "value_status": {"enum": ["observed", "partial", "missing", "suppressed", "not_applicable"]}
+      }
+    }}
+  },
+  "$defs": {"count": {"type": ["integer", "null"], "minimum": 0, "maximum": 9007199254740991}}
+}

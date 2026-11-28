@@ -1,0 +1,206 @@
+{
+  "schema_version": "0.1",
+  "description": "Publisher source registry for the Wardline research pipeline. Blocked entries have no verified attachment URL.",
+  "policy": {
+    "allowed_hosts": [
+      "files.digital.nhs.uk",
+      "digital.nhs.uk",
+      "www.england.nhs.uk"
+    ],
+    "https_only": true,
+    "max_bytes": 52428800,
+    "allowed_content_types": [
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "text/csv",
+      "application/zip",
+      "application/vnd.ms-excel",
+      "application/pdf"
+    ],
+    "user_agent": "wardline-research-pipeline/0.1 (educational research project; aggregate public data only)",
+    "bot_protection": "Landing pages on digital.nhs.uk sit behind a Cloudflare interactive challenge and pages on www.england.nhs.uk behind an automatic challenge. The pipeline never attempts to defeat either: it only requests listed file addresses, and a challenge or error page is never saved (content type and signature checks). See SOURCES.md and docs/DATA_SOURCES.md."
+  },
+  "sources": [
+    {
+      "source_id": "NHS-ANNUAL-2526-SUMMARY-TABS",
+      "status": "retrieved",
+      "publication_title": "Hospital Admitted Patient Care and Adult Critical Care Activity: Summary table - 2025-26",
+      "publication_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
+      "attachment_url": "https://files.digital.nhs.uk/94/B80261/hosp-epis-stat-admi-summary-tabs-2025-26.xlsx",
+      "schema": "hes-annual-summary-tables",
+      "filename": "hosp-epis-stat-admi-summary-tabs-2025-26.xlsx",
+      "local_path": "data/raw/nhs-annual-2025-26/hosp-epis-stat-admi-summary-tabs-2025-26.xlsx",
+      "publisher": "NHS England (Secondary Care Open Data and Publications)",
+      "release_date": "2026-09-24",
+      "release_date_basis": "Title sheet cell A10: 'Publication date: 24th September 2026'",
+      "http_last_modified": "Tue, 22 Sep 2026 10:53:11 GMT",
+      "http_etag": "\"1ec570df258d1925a0ff5f8316c979c0-1\"",
+      "accessed_utc": "2026-11-24T10:05:56Z",
+      "bytes": 99129,
+      "sha256": "8E1C131D37DF0E5463C2C2836425B8D18A7B6AB2A23C1C599239B5144F255C8F",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence",
+        "basis": "Title sheet cell A34: free re-use in any format or medium, excluding logos"
+      },
+      "geography": "England (NHS hospitals and NHS-funded independent-sector activity)",
+      "period_coverage": "Financial years 2016-17 to 2025-26 (annual tables); calendar months April 2025 to March 2026 (Summary table 3 only)",
+      "release_status": "UNVERIFIED — the workbook does not state final/provisional. Confirm on the 'About this publication' page (blocked) before labelling official_final.",
+      "dataset_mode_proposed": "official_final (pending confirmation)",
+      "parser_version": null
+    },
+    {
+      "source_id": "NHS-ANNUAL-2526-LANDING",
+      "status": "blocked_cloudflare_challenge",
+      "publication_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
+      "evidence": "The publisher landing page returned a challenge. The separately registered workbook attachment was retrieved.",
+      "needed_for": "list of all annual attachments (diagnosis, specialty, provider, ICB tables), About-this-publication text, final/provisional wording, admission-method definitions"
+    },
+    {
+      "source_id": "NHS-MONTHLY-INDEX",
+      "status": "blocked_cloudflare_challenge",
+      "publication_url": "https://digital.nhs.uk/data-and-information/publications/statistical/provisional-monthly-hospital-episode-statistics-for-admitted-patient-care-outpatient-and-accident-and-emergency-data",
+      "evidence": "The publisher landing page returned a challenge, so the attachment index was unavailable.",
+      "needed_for": "multi-year monthly FAE series (provisional snapshots incl. M13 full-year releases), open-data CSV attachment URLs"
+    },
+    {
+      "source_id": "NHS-MONTHLY-2526-M13",
+      "status": "blocked_cloudflare_challenge",
+      "publication_url": "https://digital.nhs.uk/data-and-information/publications/statistical/provisional-monthly-hospital-episode-statistics-for-admitted-patient-care-outpatient-and-accident-and-emergency-data/april-2025---march-2026-m13",
+      "evidence": "The URL was listed in public search results. The publisher page content was unavailable.",
+      "needed_for": "provisional full-year snapshot; cross-check of the 2025-26 final monthly table"
+    },
+    {
+      "source_id": "NHS-MONTHLY-2627-JUL",
+      "status": "blocked_cloudflare_challenge",
+      "publication_url": "https://digital.nhs.uk/data-and-information/publications/statistical/provisional-monthly-hospital-episode-statistics-for-admitted-patient-care-outpatient-and-accident-and-emergency-data/april-2026---july-2026",
+      "evidence": "This landing-page URL is unconfirmed. No attachment from it was used.",
+      "needed_for": "newer provisional snapshot for FY 2026-27 months; not guaranteed to be the latest"
+    },
+    {
+      "source_id": "DATAGOV-HES-PROVISIONAL-MONTHLY-LEGACY",
+      "status": "retrieved_metadata_only_not_used",
+      "publication_url": "https://data.gov.uk/api/action/package_show?id=provisional-monthly-hospital-episode-statistics-for-admitted-patient-care-outpatient-and-accident",
+      "note": "Catalogue entry lists 37 legacy CSVs covering April 2013 - May 2016 only (hscic.gov.uk). Stale, different table layout, not comparable with the 2025-26 publication. Not downloaded."
+    },
+    {
+      "source_id": "NHSE-AE-MONTHLY-TIMESERIES-2026-10",
+      "status": "retrieved",
+      "attachment_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Monthly-AE-Time-Series-October-2026-Es49Qw.xls",
+      "filename": "Monthly-AE-Time-Series-October-2026-Es49Qw.xls",
+      "local_path": "data/raw/nhs-ae-monthly-timeseries-2026-10/Monthly-AE-Time-Series-October-2026-Es49Qw.xls",
+      "publisher": "NHS England",
+      "accessed_utc": "2026-11-26T07:14:56Z",
+      "bytes": 455168,
+      "sha256": "87F27F8A75170DBA088E45D4DF8A4236CD6EFE21AE4594EBD0E057AC98986B31",
+      "content_type": "application/vnd.ms-excel",
+      "publication_title": "A&E Attendances and Emergency Admissions: monthly time series, October 2026",
+      "publication_url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
+      "schema": "nhse-ae-monthly-timeseries",
+      "release_date": "2026-11-12",
+      "release_date_basis": "Activity sheet, 'Published: 12th November 2026'",
+      "http_last_modified": "Thu, 12 Nov 2026 09:15:57 GMT",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence",
+        "basis": "stated on the A&E statistics page (observed 2026-11-26)"
+      },
+      "geography": "England, all providers meeting the collection threshold (including independent sector)",
+      "period_coverage": "August 2010 to October 2026; months before June 2015 are publisher estimates",
+      "publication_status": "Published; revised 12 November 2026; twice-yearly revisions process",
+      "sheets": [
+        "Activity",
+        "Performance",
+        "Booking",
+        "Notes",
+        "Chart Data",
+        "Charts"
+      ],
+      "measure_definitions": "A&E Attendances and Emergency Admissions Monthly Return Definitions v5.0 (August 2020)",
+      "comparability": "Comparable within itself from June 2015 (reported months); NOT the same measure as HES finished admission episodes",
+      "known_revisions": "Revised on 12 November 2026; the publisher revises material errors twice a year"
+    },
+    {
+      "source_id": "NHSE-AE-DEFINITIONS-V5",
+      "status": "retrieved",
+      "attachment_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/AE-Attendances-Emergency-Definitions-v5.0-final-August-2020.pdf",
+      "filename": "AE-Attendances-Emergency-Definitions-v5.0-final-August-2020.pdf",
+      "local_path": "data/raw/nhs-ae-monthly-timeseries-2026-10/AE-Attendances-Emergency-Definitions-v5.0-final-August-2020.pdf",
+      "publisher": "NHS England",
+      "accessed_utc": "2026-11-26T07:15:24Z",
+      "bytes": 239260,
+      "sha256": "BA9434D35696986A43AB7919E3B43E8AD40EE15408377B1BFC8572849DDD0849",
+      "content_type": "application/pdf",
+      "publication_title": "A&E Attendances and Emergency Admissions Monthly Return Definitions v5.0 (August 2020)",
+      "publication_url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
+      "schema": "documentation",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence"
+      }
+    },
+    {
+      "source_id": "NHSE-AE-CRS-IMPACT",
+      "status": "retrieved",
+      "attachment_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/07/Impact-of-CRS-on-national-AE-timeseries.pdf",
+      "filename": "Impact-of-CRS-on-national-AE-timeseries.pdf",
+      "local_path": "data/raw/nhs-ae-monthly-timeseries-2026-10/Impact-of-CRS-on-national-AE-timeseries.pdf",
+      "publisher": "NHS England",
+      "accessed_utc": "2026-11-26T07:15:25Z",
+      "bytes": 132085,
+      "sha256": "7D9E9E102BDF7416BC1DF356B99BE52B0C1A08C8BA2633B2361C71C8FCEA8003",
+      "content_type": "application/pdf",
+      "publication_title": "Impact of CRS field testing on the national A&E time series",
+      "publication_url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
+      "schema": "documentation",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence"
+      }
+    },
+    {
+      "source_id": "NHSE-AE-COMMENTARY-2026-03",
+      "status": "retrieved",
+      "attachment_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Statistical-commentary-March-2026-G4dal2.pdf",
+      "filename": "Statistical-commentary-March-2026-G4dal2.pdf",
+      "local_path": "data/raw/nhs-ae-monthly-timeseries-2026-10/Statistical-commentary-March-2026-G4dal2.pdf",
+      "publisher": "NHS England",
+      "accessed_utc": "2026-11-26T07:17:11Z",
+      "bytes": 226595,
+      "sha256": "F9843E6721DD5078B4B08A546A129A498FF26DBCCB96BDA59314658CD0768DEF",
+      "content_type": "application/pdf",
+      "publication_title": "A&E Attendances and Emergency Admissions March 2026 Statistical Commentary",
+      "publication_url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
+      "schema": "documentation",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence"
+      }
+    },
+    {
+      "source_id": "NHSE-MAR-COMMISSIONER-TIMESERIES-2020-05",
+      "status": "retrieved",
+      "attachment_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/07/MAR_Comm-Timeseries-May-20-qQ0K3.xls",
+      "filename": "MAR_Comm-Timeseries-May-20-qQ0K3.xls",
+      "local_path": "data/raw/nhs-mar-commissioner-timeseries-2020-05/MAR_Comm-Timeseries-May-20-qQ0K3.xls",
+      "publisher": "NHS England",
+      "accessed_utc": "2026-11-26T07:15:22Z",
+      "bytes": 55808,
+      "sha256": "D6614FFFCFDD5A468657C1526CEF2DDE4D10CB401F99256B9EF425F45E187402",
+      "content_type": "application/vnd.ms-excel",
+      "publication_title": "Monthly Hospital Activity: commissioner-based time series April 2008 to May 2020",
+      "publication_url": "https://www.england.nhs.uk/statistics/statistical-work-areas/hospital-activity/monthly-hospital-activity/mar-data/",
+      "schema": "nhse-mar-timeseries-not-integrated",
+      "release_date": "2020-07-09",
+      "release_date_basis": "sheet header 'Published: 9th July 2020'",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence",
+        "basis": "NHS England publication; confirm in the licence review"
+      },
+      "period_coverage": "April 2008 to May 2020 (collection retired)",
+      "publication_status": "Final of a retired collection; revised up to March 2020",
+      "comparability": "Commissioner basis, G&A first consultant episodes; not comparable with HES FAE or the A&E series. Recorded, not used (ADR-020)."
+    }
+  ]
+}
